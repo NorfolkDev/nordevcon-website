@@ -12,7 +12,7 @@
     <x-gallery />
 
     {{-- <x-tickets /> --}}
-    {{-- <x-schedule /> --}}
+    <x-schedule />
     <x-sponsors />
     <x-discord />
     <x-newsletter />

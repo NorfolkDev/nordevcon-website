@@ -44,7 +44,7 @@
                 {{ $day->date->isoFormat("dddd, Do MMM") }}
             </li>
             @foreach ($day->timeSlots as $timeSlot)
-                <li>
+                <li class="col-start-1">
                     <h3
                         class="pt-2 align-top text-2xl tabular-nums leading-none text-gray-600"
                     >

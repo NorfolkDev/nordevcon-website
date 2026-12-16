@@ -31,7 +31,7 @@
                 <div class="-space-x-12 group-hover:space-x-2">
                     @foreach ($session->speakers as $speaker)
                         <img class="inline-block w-24 rounded-full border-2 border-slate-900 transition-all ease-in-out"
-                            alt="{{ $speaker->fullName }} is at nor(DEV): con 2024"
+                            alt="{{ $speaker->fullName }} is at {{ config('variables.short_title') }}"
                             src="{{ $speaker->profilePictureUrl }}" />
                     @endforeach
                 </div>
