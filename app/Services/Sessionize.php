@@ -29,8 +29,7 @@ class Sessionize
 
         $speakers = self::getSpeakers();
 
-        // return Schedule::fromSessionize($data, $speakers);
-        return Schedule::fromSessionize([], []);
+        return Schedule::fromSessionize($data, $speakers);
     }
 
     public static function getSpeakers(?int $ttl = 10_800): Speakers
@@ -50,7 +49,6 @@ class Sessionize
             return $response->json();
         });
 
-        // return Speakers::fromSessionize($data);
-        return Speakers::fromSessionize([]);
+        return Speakers::fromSessionize($data);
     }
 }
