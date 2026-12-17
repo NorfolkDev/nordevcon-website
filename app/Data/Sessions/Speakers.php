@@ -15,7 +15,7 @@ class Speakers
         //
     }
 
-    static function fromSessionize(array $data): self
+    public static function fromSessionize(array $data): self
     {
         return new self(
             collect($data)

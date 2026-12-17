@@ -32,7 +32,7 @@
                     Workshops
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Get Hands-On
                 </p>
@@ -56,7 +56,7 @@
                     Speakers
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Learn from the Best
                 </p>
@@ -87,7 +87,7 @@
                     Socials & Networking
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Connect with the Community
                 </p>
@@ -109,7 +109,7 @@
                     The Timeline
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     What's the plan?
                 </p>

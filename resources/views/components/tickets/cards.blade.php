@@ -5,7 +5,7 @@
         class="col-span-3 my-4 flex flex-col items-stretch overflow-hidden rounded-lg shadow-lg lg:col-span-2 lg:flex-row"
     >
         <div
-            class="flex flex-1 flex-grow flex-col border-b-2 border-gray-700 lg:border-b-0 lg:border-r-2"
+            class="flex flex-1 grow flex-col border-b-2 border-gray-700 lg:border-b-0 lg:border-r-2"
         >
             @if(isset($tickets['thursday']))
                 <x-tickets.item
@@ -20,7 +20,7 @@
         </div>
 
         <div
-            class="flex flex-1 flex-grow flex-col border-t-2 border-gray-700 lg:border-l-2 lg:border-t-0"
+            class="flex flex-1 grow flex-col border-t-2 border-gray-700 lg:border-l-2 lg:border-t-0"
         >
             @if(isset($tickets['friday']))
                 <x-tickets.item

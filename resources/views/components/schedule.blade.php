@@ -36,7 +36,7 @@
     </div>
 
     <ol
-        class="grid grid-cols-[auto_repeat(1,_1fr)] gap-4 lg:grid-cols-[auto_repeat(3,_1fr)]"
+        class="grid grid-cols-[auto_repeat(1,1fr)] gap-4 lg:grid-cols-[auto_repeat(3,_1fr)]"
     >
         @foreach ($schedule->days as $day)
             <li class="col-span-2 py-4 text-2xl font-bold lg:col-span-4">

@@ -11,8 +11,8 @@ class Hero extends Component
 {
     public function render(): View|Closure|string
     {
-        $speakerCount = Sessionize::getSpeakers()->list->count();
+        $speakerCount = app(Sessionize::class)->speakers()->list->count();
 
-        return view('components.hero', compact("speakerCount"));
+        return view('components.hero', compact('speakerCount'));
     }
 }

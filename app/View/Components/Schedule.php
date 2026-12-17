@@ -11,8 +11,8 @@ class Schedule extends Component
 {
     public function render(): View|Closure|string
     {
-        $schedule = Sessionize::getSessions();
+        $schedule = app(Sessionize::class)->schedule();
 
-        return view('components.schedule', compact("schedule"));
+        return view('components.schedule', compact('schedule'));
     }
 }

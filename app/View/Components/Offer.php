@@ -27,7 +27,7 @@ class Offer extends Component
      */
     public function shouldRender(): bool
     {
-        if (!$this->offer['starts_at'] || !$this->offer['ends_at'] || !$this->offer['code']) {
+        if (! $this->offer['starts_at'] || ! $this->offer['ends_at'] || ! $this->offer['code']) {
             return false;
         }
 

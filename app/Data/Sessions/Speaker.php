@@ -17,15 +17,15 @@ class Speaker
         //
     }
 
-    static function fromSessionize(array $data): self
+    public static function fromSessionize(array $data): self
     {
         return new self(
-            $data["id"] ?? "",
-            $data["fullName"] ?? "",
-            $data["bio"] ?? "",
-            $data["tagLine"] ?? "",
-            $data["profilePicture"] ?: Vite::asset("resources/img/avatar.png"),
-            $data["keynote"] ?? "",
+            $data['id'] ?? '',
+            $data['fullName'] ?? '',
+            $data['bio'] ?? '',
+            $data['tagLine'] ?? '',
+            $data['profilePicture'] ?: Vite::asset('resources/img/avatar.png'),
+            $data['keynote'] ?? '',
         );
     }
 }

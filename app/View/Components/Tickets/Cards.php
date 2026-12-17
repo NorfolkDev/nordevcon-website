@@ -2,8 +2,9 @@
 
 namespace App\View\Components\Tickets;
 
-use Illuminate\View\Component;
+use Illuminate\Contracts\View\View;
 use Illuminate\Support\Carbon;
+use Illuminate\View\Component;
 
 class Cards extends Component
 {
@@ -22,7 +23,7 @@ class Cards extends Component
     public function getTickets()
     {
         $config = config('tickets');
-        if (!$config) {
+        if (! $config) {
             return [];
         }
 
@@ -47,8 +48,8 @@ class Cards extends Component
 
             if ($activeTier) {
                 $processed[$key] = array_merge($ticket, [
-                    'price' => '£' . $activeTier['price'],
-                    'rrp' => $activeTier['rrp'] ? '£' . $activeTier['rrp'] : null,
+                    'price' => '£'.$activeTier['price'],
+                    'rrp' => $activeTier['rrp'] ? '£'.$activeTier['rrp'] : null,
                     'tier_name' => $activeTier['name'],
                 ]);
             }
@@ -60,7 +61,7 @@ class Cards extends Component
     /**
      * Get the view / contents that represent the component.
      *
-     * @return \Illuminate\Contracts\View\View|\Closure|string
+     * @return View|\Closure|string
      */
     public function render()
     {

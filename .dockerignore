@@ -1,0 +1,53 @@
+# Version control and CI
+.git
+.github
+.gitattributes
+.gitignore
+
+# Secrets never belong in an image layer.
+.env
+.env.*
+auth.json
+
+# Rebuilt inside the image by their own stages.
+node_modules
+vendor
+public/build
+public/css/filament
+public/fonts/filament
+public/hot
+public/js/filament
+public/storage
+
+# Generated caches: baked fresh at build time.
+bootstrap/cache/*.php
+storage/framework/cache/data/*
+!storage/framework/cache/data/.gitignore
+storage/framework/sessions/*
+!storage/framework/sessions/.gitignore
+storage/framework/views/*.php
+storage/framework/testing/*
+!storage/framework/testing/.gitignore
+storage/logs/*.log
+storage/app/public/*
+!storage/app/public/.gitignore
+storage/app/*.sqlite
+database/*.sqlite
+
+# Dev-only tooling that the runtime image has no use for.
+tests
+phpunit.xml
+pint.json
+Dockerfile
+.dockerignore
+compose.yml
+compose.override.yml
+README.md
+AGENTS.md
+CLAUDE.md
+.editorconfig
+
+# Editor and OS noise
+.idea
+.vscode
+.DS_Store

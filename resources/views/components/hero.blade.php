@@ -8,7 +8,7 @@
         <div class="flex flex-col items-end gap-8 text-white">
             <x-logo class="w-full max-w-sm lg:max-w-lg" />
             <p
-                class="font-display bg-move inline bg-gradient-to-r from-wave-purple via-wave-pink to-wave-orange bg-clip-text text-right text-4xl font-extrabold leading-normal tracking-tight text-transparent lg:text-6xl"
+                class="font-display bg-move inline bg-linear-to-r from-wave-purple via-wave-pink to-wave-orange bg-clip-text text-right text-4xl font-extrabold leading-normal tracking-tight text-transparent lg:pb-[0.15em] lg:text-6xl lg:leading-none"
             >
                 {{ config("variables.date") }}
             </p>
@@ -25,7 +25,7 @@
 </section>
 
 <div id="wave-sentinel" class="h-0"></div>
-<div id="wave-container" class="sticky -top-[6vw] z-40 -mb-[6vw] -mt-[6vw]">
+<div id="wave-container" class="sticky top-[-6vw] z-40 mb-[-6vw] mt-[-6vw]">
     <div
         class="absolute bottom-2/3 left-0 right-0 z-50 flex overflow-hidden lg:items-end lg:justify-end"
     >

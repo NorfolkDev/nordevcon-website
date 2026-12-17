@@ -1,14 +1,15 @@
-<html>
+<!DOCTYPE html>
+<html lang="en-GB">
     <head>
         <meta charset="utf-8" />
         <title>@yield("title") | {{ config("variables.title") }}</title>
         <meta
             property="og:title"
-            content="@yield(" title") | {{ config("variables.title") }}"
+            content="@yield("title") | {{ config("variables.title") }}"
         />
         <meta
             name="twitter:title"
-            content="@yield(" title") | {{ config("variables.title") }}"
+            content="@yield("title") | {{ config("variables.title") }}"
         />
 
         <meta
@@ -37,12 +38,12 @@
 
         @stack("meta")
 
-        @googlefonts(["nonce" => csp_nonce()])
+        @fonts
         @vite("resources/css/app.css")
-        @turnstileScripts()
+        <x-turnstile.scripts />
     </head>
 
-    <body class="min-h-[100dvh] bg-gray-100">
+    <body class="min-h-dvh bg-gray-100">
         <main>
             @yield("content")
         </main>

@@ -2,7 +2,7 @@
     x-ref="offer"
     x-data="{ disable: Alpine.$persist(false).as(@js('offer-dismissed-' . $offer['code'])) }"
     x-init="$nextTick(() => { if (!disable) $el.showModal() })"
-    class="w-full bg-transparent p-0 backdrop:bg-black backdrop:bg-opacity-50"
+    class="w-full bg-transparent p-0 backdrop:bg-black/50"
 >
     <form class="mx-auto max-w-2xl overflow-hidden rounded-md bg-wave-pink text-white shadow-md" method="dialog">
         <header class="flex justify-end p-4">

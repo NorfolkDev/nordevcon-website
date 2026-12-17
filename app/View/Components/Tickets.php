@@ -23,7 +23,7 @@ class Tickets extends Component
     {
         $tiers = config('tickets.full.tiers');
 
-        if (!$tiers) {
+        if (! $tiers) {
             return null;
         }
 
@@ -63,4 +63,3 @@ class Tickets extends Component
         return view('components.tickets');
     }
 }
-

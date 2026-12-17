@@ -23,7 +23,7 @@ class Session
     {
         $startsAt = Carbon::parse($data['session']['startsAt']);
         $endsAt = Carbon::parse($data['session']['endsAt']);
-        $duration = $endsAt->diffInMinutes($startsAt);
+        $duration = (int) $startsAt->diffInMinutes($endsAt);
 
         $speakerCollection = collect($data['session']['speakers'])
             ->map(fn ($speakerData) => $speakers->list->first(fn ($speaker) => $speaker->id === $speakerData['id']));
@@ -36,7 +36,7 @@ class Session
                 'endsAt' => $endsAt,
                 'duration' => $duration,
                 'speakers' => $speakerCollection,
-                'theme' => self::THEME[$data['session']['room']],
+                'theme' => self::THEME[$data['session']['room']] ?? 'border-gray-400',
             ]
         );
     }

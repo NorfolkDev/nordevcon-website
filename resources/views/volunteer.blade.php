@@ -31,7 +31,7 @@
                     Join Our Team
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Be a Part of the Community
                 </p>
@@ -58,7 +58,7 @@
                     Volunteer Roles
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Find Your Fit
                 </p>
