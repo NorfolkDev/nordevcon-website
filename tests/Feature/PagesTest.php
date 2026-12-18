@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\Route;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\TestCase;
 
@@ -57,5 +58,15 @@ class PagesTest extends TestCase
     public function test_the_admin_panel_requires_a_login(): void
     {
         $this->get('/admin')->assertRedirect('/admin/login');
+    }
+
+    public function test_urls_use_https_when_the_proxy_says_so(): void
+    {
+        Route::get('/__url', fn () => url('/'));
+
+        $this->withServerVariables(['REMOTE_ADDR' => '10.0.1.5'])
+            ->withHeader('X-Forwarded-Proto', 'https')
+            ->get('/__url')
+            ->assertContent('https://localhost');
     }
 }
