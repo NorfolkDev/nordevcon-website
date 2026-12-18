@@ -1,0 +1,29 @@
+name: nordevcon
+
+# Production-shaped: the code is baked into the image and storage/app (SQLite +
+# sponsor logos) lives on a named volume, as on Dokploy. compose.override.yml is
+# picked up automatically and turns this into a dev environment; run
+# `docker compose -f compose.yml up --build` to try the production image itself.
+services:
+  app:
+    image: ${APP_IMAGE:-nordevcon:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: app
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "${APP_PORT:-80}:8080"
+    volumes:
+      - app-storage:/var/www/html/storage/app
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8080/up"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  app-storage:

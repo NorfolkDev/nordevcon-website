@@ -16,7 +16,7 @@
                 aria-hidden="true"
             >
                 <div
-                    class="aspect-[1097/845] w-[68.5625rem] bg-gradient-to-r from-wave-pink to-wave-orange opacity-[0.45]"
+                    class="aspect-1097/845 w-[68.5625rem] bg-linear-to-r from-wave-pink to-wave-orange opacity-[0.45]"
                     style="
                         clip-path: polygon(
                             74.1% 44.1%,
@@ -44,7 +44,7 @@
                 aria-hidden="true"
             >
                 <div
-                    class="aspect-[1097/845] w-[68.5625rem] bg-gradient-to-r from-wave-pink to-wave-orange opacity-25"
+                    class="aspect-1097/845 w-[68.5625rem] bg-linear-to-r from-wave-pink to-wave-orange opacity-25"
                     style="
                         clip-path: polygon(
                             74.1% 44.1%,

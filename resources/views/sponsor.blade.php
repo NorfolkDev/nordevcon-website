@@ -4,7 +4,7 @@
 
 @section("page")
     <div
-        class="mx-auto my-12 max-w-7xl space-y-6 px-4 text-4xl font-extrabold uppercase leading-tight tracking-wide text-wave-purple lg:space-y-16 lg:text-7xl"
+        class="mx-auto my-12 max-w-7xl space-y-6 px-4 text-4xl font-extrabold uppercase leading-tight tracking-wide text-wave-purple lg:space-y-16 lg:text-7xl lg:leading-none"
     >
         <p>
             It's not just about clocking up the
@@ -284,7 +284,7 @@
     <div class="bg-white py-12">
         <div class="relative py-24">
             <div
-                class="bg-move absolute inset-y-0 left-0 w-1/2 rounded-r-3xl bg-gradient-to-br from-wave-purple via-wave-pink to-wave-orange"
+                class="bg-move absolute inset-y-0 left-0 w-1/2 rounded-r-3xl bg-linear-to-br from-wave-purple via-wave-pink to-wave-orange"
             ></div>
             <div class="relative mx-auto max-w-7xl px-4">
                 <div class="rounded-lg bg-gray-900">
@@ -505,8 +505,8 @@
                     <p
                         class="mx-auto mt-3 max-w-4xl text-xl text-slate-700 sm:mt-5 sm:text-2xl"
                     >
-                        Thank you for considering a partnership with nor(DEV):
-                        con 2026.
+                        Thank you for considering a partnership with
+                        {{ config("variables.short_title") }}.
                     </p>
 
                     <p class="mx-auto mt-3 max-w-4xl text-xl text-slate-700">
@@ -573,7 +573,9 @@
                         />
                     </div>
 
-                    <x-turnstile />
+                    <div class="col-span-12">
+                        <x-turnstile />
+                    </div>
 
                     <div class="col-span-12 flex justify-end">
                         <button

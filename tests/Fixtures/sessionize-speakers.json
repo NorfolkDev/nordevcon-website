@@ -1,0 +1,496 @@
+[
+  {
+    "id": "23d81580-b4a9-47b8-a7db-5c59e2c05db9",
+    "firstName": "Ainsley",
+    "lastName": "Clark",
+    "fullName": "Ainsley Clark",
+    "bio": "Ainsley Clark is a Go Developer Advocate at JetBrains specialising in Go, scalable backend systems & modern front-end designs. He's a regular voice in the community and leads workshops that take engineers from fundamentals to production-ready code.\r\n\r\nWith a background in full-stack development, Ainsley is passionate about using Go beyond traditional backends, including for frontends and web applications. He also runs ainsley.dev, a web development and design company where he builds bespoke websites and APIs.\r\n\r\nWhen he's not on the keyboard, he enjoys scuba diving and tinkering with new tech.",
+    "tagLine": "Go Developer Advocate at JetBrains ",
+    "profilePicture": "https://cdn.sessionize.com/image/2ffd-400o400o1-Ucx22QaK2iDwDFYNAkwDYx.png",
+    "sessions": [
+      {
+        "id": 1350903,
+        "name": "Why the Best Engineers Don't Always Get Promoted"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b46dfcf0-24ef-4e36-918c-ceb1a01c1a62",
+    "firstName": "Andrew",
+    "lastName": "Poole",
+    "fullName": "Andrew Poole",
+    "bio": "Andrew Poole started writing code for a living in 2005, most recently as a Senior Backend Engineer at Flagstone, and ClearBank before that. He loves solving problems, design and architecture, communicating ideas and the incredible creativity of software engineering, especially now with LLMs and agentic tooling. He’s interested in event sourcing, immutable architecture and distributed systems. He also enjoys mentoring others and building great team culture. He has previously been a successful team lead, but what really drives him is striving to write elegant, intentional code which is easy to understand and maintain. He absolutely loves C# and only really dabbles in other languages in order to write better C#. Outside of work Andrew is a husband and father of 2 who enjoys making music, especially playing bass guitar and making things in his shed. Andrew started speaking at meetups and conferences in 2024.",
+    "tagLine": "Senior Backend Engineer @ Flagstone",
+    "profilePicture": "https://cdn.sessionize.com/image/a533-400o400o1-XVeKWDX2bKefoch5cjgiPc.jpg",
+    "sessions": [
+      {
+        "id": 1236940,
+        "name": "Software engineering is dead. Long live Software engineering! Surviving and thriving in the new era"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "2915d097-9708-482e-a267-b873229bb830",
+    "firstName": "Ben",
+    "lastName": "Askew-Gale",
+    "fullName": "Ben Askew-Gale",
+    "bio": "Self-taught Python software developer and Rust enthusiast. I develop tooling and automations for a NatWest data science team.",
+    "tagLine": "Python Software Developer at NatWest",
+    "profilePicture": "https://cdn.sessionize.com/image/34d3-400o400o1-VreYRgLGDtZ7hWY3GxBihN.jpg",
+    "sessions": [
+      {
+        "id": 1221273,
+        "name": "Mastering Composition vs Inheritance"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "48de55ba-3787-48e9-a36a-01756f4c6ab8",
+    "firstName": "Chris",
+    "lastName": "Oldwood",
+    "fullName": "Chris Oldwood",
+    "bio": "Chris is a freelance programmer who started out as a bedroom coder in the 80’s writing assembly language on 8-bit micros. These days it's enterprise grade technology in plush corporate offices, or remotely from his breakfast bar. He also commentates on the Godmanchester duck race.",
+    "tagLine": "Dev",
+    "profilePicture": "https://cdn.sessionize.com/image/ee19-400o400o1-atY4tCyXDBfoGr6nh6cXxq.png",
+    "sessions": [
+      {
+        "id": 1347443,
+        "name": "Knowledge Sharing: Show Your Workings!"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3a76506a-5c6c-4118-937b-6f7b6eefa975",
+    "firstName": "Clifford",
+    "lastName": "Agius",
+    "fullName": "Clifford Agius",
+    "bio": "Clifford Agius, Freelance .NET Developer and also blogs from time to time, is currently a three-time Developer Technologies & IoT MVP, specialising in Xamarin/.NET MAUI and IoT. By day, an airline pilot flying Airbus A320 aircraft around Europe and when not doing that, Clifford freelances as a .NET developer. An active member of the .NET community, he is a regular speaker at conferences and meet-ups around the world.\r\n\r\nClifford graduated as an engineer from the Ford Technical Training Centre in 1995. After 11 years as an electrical/mechanical engineer working with Robotics and PLC Programming, he trained to become an Airline Pilot in 2001. Clifford became a Microsoft Valued Professional (MVP) in 2020.",
+    "tagLine": "Freelance Developer that just so happens to fly an Airbus A320 around the Europe.",
+    "profilePicture": "https://cdn.sessionize.com/image/0ab8-400o400o1-LnHqrZMxJMhBXWUkoiGQ1Z.jpg",
+    "sessions": [
+      {
+        "id": 1320797,
+        "name": "Using the ESP32 and DotNET NanoFramework to secure Aircraft"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f7f8cfd3-1b5a-434e-ab38-c2ca8963256b",
+    "firstName": "Corwin",
+    "lastName": "Kuiper",
+    "fullName": "Corwin Kuiper",
+    "bio": "Corwin is the creator of a popular Rust library for making Game Boy Advance games called `agb` and has released nine games for the platform.",
+    "tagLine": "Software Engineer, Gearset",
+    "profilePicture": "https://cdn.sessionize.com/image/77df-400o400o1-JrPJ8jZZ9HkXz95GoamAm3.jpg",
+    "sessions": [
+      {
+        "id": 1345040,
+        "name": "Rust on the Game Boy Advance"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "9b2c3969-dc5d-4fdc-a015-e1092ee2679d",
+    "firstName": "Daryl",
+    "lastName": "Dudey",
+    "fullName": "Daryl Dudey",
+    "bio": "Daryl works at CrateDB, helping developers and data teams build applications with real-time data. He focuses on distributed SQL, time-series data, analytics and AI, turning technical concepts into practical examples and open-source demos. He enjoys sharing lessons learned from building data-intensive systems and helping teams get useful answers from complex, fast-moving data.",
+    "tagLine": "Developer Advocate at CrateDB | Real-time analytics, distributed SQL and AI",
+    "profilePicture": "https://cdn.sessionize.com/image/fa0a-400o400o1-9cbHag8E7WDLg4PDho99Xz.jpg",
+    "sessions": [
+      {
+        "id": 1308342,
+        "name": "The Map Is the Easy Part: Building a Useful Geospatial Application"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "67a075a3-a111-4116-bd44-a25a01485959",
+    "firstName": "Dennie",
+    "lastName": "Declercq",
+    "fullName": "Dennie Declercq",
+    "bio": "Dennie is Microsoft MVP Developer Technologies and has experience in accessibility with Microsoft technologies. In daily life Dennie is president and developer at DDSoft, a nonprofit that connects IT to People who are less tech-savvy. Dennie invented technical solutions and systems to help people with disabilities to participate in their daily life. Thanks to his autism he's the right man at the right spot to contribute as a volunteer in function of people with disabilities.",
+    "tagLine": "Microsoft MVP || Developer & President DDSoft",
+    "profilePicture": "https://cdn.sessionize.com/image/e7d6-400o400o1-4KpzM5JthZifL9ynFoWHbv.jpg",
+    "sessions": [
+      {
+        "id": 1283102,
+        "name": "Building for the (digital) Illiterate users"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "5e1285d1-b732-4d2b-88ee-48f71009ad90",
+    "firstName": "Dennis",
+    "lastName": "Moes",
+    "fullName": "Dennis Moes",
+    "bio": "I am a software engineer at Info Support in the Netherlands, and an indie developer in my spare time. One of my biggest side projects is my plane tracking app. Which is also where my passion for plane spotting comes in.",
+    "tagLine": "Software engineer at Info Support, indie app developer, and plane enthusiast",
+    "profilePicture": "https://cdn.sessionize.com/image/dfda-400o400o1-D7Rz9sejoPx6Aaz5U7yzfB.jpg",
+    "sessions": [
+      {
+        "id": 1340667,
+        "name": "Can you see this slide? What happens when we forget about accessibility"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "f1cad341-5e14-460e-ae1a-7263b4a7852b",
+    "firstName": "Frances",
+    "lastName": "Buontempo",
+    "fullName": "Frances Buontempo",
+    "bio": "Frances Buontempo is currently editor of the ACCU’s Overload magazine and has written a book on Genetic Algorithms and Machine Learning and is currently writing a C++ book to help people catch up since C++11",
+    "tagLine": "Author and consultant",
+    "profilePicture": "https://cdn.sessionize.com/image/ca43-400o400o1-V5khAPtDFEYQ68izbPzP5W.jpg",
+    "sessions": [
+      {
+        "id": 1348122,
+        "name": "Introducing C++"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c3c152a7-494c-412e-9580-1ea415e4411c",
+    "firstName": "Hans",
+    "lastName": "Muns",
+    "fullName": "Hans Muns",
+    "bio": "Hans Muns is a freelance Software Engineer and Microsoft Certified Trainer (MCT) at Backnook.\r\n\r\nAs a software engineer, Hans focuses on designing, building, and implementing software solutions mainly using the Microsoft technology stack, including .NET, C#, and Azure. He enjoys working on innovative projects that help customers address real-world challenges.\r\n\r\nIn addition to his engineering work, Hans is a Microsoft Certified Trainer, where he shares his knowledge and enthusiasm for technology with colleagues, peers, and customers, contributing to a supportive and collaborative learning environment.",
+    "tagLine": "Freelance .NET/Azure Engineer & Microsoft Certified Trainer @ Backnook",
+    "profilePicture": "https://cdn.sessionize.com/image/6804-400o400o1-E5pAsqyR6kvkSPhVZRedKq.jpg",
+    "sessions": [
+      {
+        "id": 1280122,
+        "name": "How I Escaped the Token Bill and Moved to Local AI"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "89df4083-8547-445e-bc3f-52f42af89c6e",
+    "firstName": "Hayden",
+    "lastName": "Kerr",
+    "fullName": "Hayden Kerr",
+    "bio": "I am a software developer, freelancer, and lifelong learner based in Norfolk. Having left traditional education at a young age(12), I have spent years teaching myself everything from software development and psychology to piano, climbing, and many other random things.\r\n\r\nMy fascination with learning began as a necessity but evolved into a passion. Today I spend alot of my time exploring the science of skill acquisition, attention, memory, and mastery, combining insights from psychology with real-world experiences of learning complex skills from scratch.\r\n\r\nWhen not building software, I can usually be found reading, climbing, practicing piano, or attempting to learn something that I am currently terrible at.\r\n",
+    "tagLine": "Software Developer | Lifelong Learner | Psychology & Learning Enthusiast",
+    "profilePicture": "https://cdn.sessionize.com/image/071c-400o400o1-GoyjUPUjvLoRB9jgZ72HpW.jpg",
+    "sessions": [
+      {
+        "id": 1256866,
+        "name": "The Lost Art of Learning"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3a8dc675-739b-4ccc-8b6c-92eb4f1b7f1b",
+    "firstName": "Isaac",
+    "lastName": "Oldwood",
+    "fullName": "Isaac Oldwood",
+    "bio": "Isaac Oldwood is a Software Engineer working in the Insurance Industry. He taught himself Python at university to (unsuccessfully) purchase a pair of limited edition shoes. He organises Software Crafters Cambridge, a monthly tech meetup. In his spare time he enjoys reading, rugby and running.",
+    "tagLine": "Technical Lead - Canopy Specialty Insurance",
+    "profilePicture": "https://cdn.sessionize.com/image/8970-400o400o1-XJSUZ9QJmxsfxAWCoJhmf8.jpg",
+    "sessions": [
+      {
+        "id": 1337019,
+        "name": "What’s in my toolbox?"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "4dfc7173-c567-47e9-810a-fb801a1d4ea5",
+    "firstName": "Jack",
+    "lastName": "Saunders",
+    "fullName": "Jack Saunders",
+    "bio": "Jack D. Saunders is Technical Director at Trident Intelligent Solutions, where he leads a team building AI and data systems for organisations in heavily regulated, high-stakes sectors. A lot of the job comes down to one question: where can a machine take over, and where does a human need to stay involved? He holds a PhD in machine learning, with published research in automated machine learning, and spends most of his time on the practical side of that question, working out where the line between automation and human judgement should sit. He speaks regularly on AI across industry and academia.",
+    "tagLine": "Technical Director, Trident Intelligent Solutions | Machine Learning PhD",
+    "profilePicture": "https://cdn.sessionize.com/image/7eca-400o400o1-nBRQ7BUvn91UmfNHjJPpCZ.png",
+    "sessions": [
+      {
+        "id": 1320799,
+        "name": "Learning to code when the AI can do it for you"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c6d5c0cd-df49-4938-9dbe-cd74002f73f1",
+    "firstName": "Jonas",
+    "lastName": "Mayer",
+    "fullName": "Jonas Mayer",
+    "bio": "Jonas Mayer is a Principal Consultant at TNG Technology Consulting. He leads TNG's Innovation Hacking team that develops experiences and prototypes that showcase cutting-edge technologies in soft- and hardware. Since 2018 he's been working on countless projects in computer vision, GenAI, LLMs and robotics - from market-leading Realtime Deepfakes, an LLM Shitposting AI, all the way to dancing humanoid robots. As a conference speaker, he has presented the Innovation Hacking projects at over a hundred conferences all across IT and tech. Prior to joining TNG, Jonas studied Informatics: Games Engineering at TU Munich.",
+    "tagLine": "TNG Technology Consulting GmbH, Principal Consultant",
+    "profilePicture": "https://cdn.sessionize.com/image/91e3-400o400o1-raEH3dSDhQH9eUBciU45cR.png",
+    "sessions": [
+      {
+        "id": 1306935,
+        "name": "Skill issue: Teaching robots to play Counter-Strike with imitation learning"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "b5804083-348b-4728-ad0d-905e22f4cde9",
+    "firstName": "Maciej",
+    "lastName": "Rząsa",
+    "fullName": "Maciej Rząsa",
+    "bio": "Software engineer with 10+ years under his belt. At Chattermill, he turns AI research into real-world products. A fan of diving deep into black boxes, he has unusual hobby of writing regular expressions by hand and arguing about their speed. When he’s not coding, he shares knowledge as a university instructor, speaker, and meetup organiser.\r\n \r\nBookworm, hiker, history nerd - ask him about Napoleon!",
+    "tagLine": "Senior Software Engineer at Chattermill",
+    "profilePicture": "https://cdn.sessionize.com/image/ed87-400o400o1-BUEgdC2c8SGJw6bLEBFUhe.png",
+    "sessions": [
+      {
+        "id": 1341219,
+        "name": "Magical journey through regex engine internals"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "2c954708-06ec-4b6b-bba1-969250ab9050",
+    "firstName": "Matt",
+    "lastName": "Reid",
+    "fullName": "Matt Reid",
+    "bio": "Matt has 15 years experience as a software developer both locally in Norwich and abroad. He works both as a senior developer and runs his own software business.",
+    "tagLine": "Senior Developer @ Small Improvements",
+    "profilePicture": "https://cdn.sessionize.com/image/8d9f-400o400o1-WSQ6K3E5KfdErB8fAefDBM.jpg",
+    "sessions": [
+      {
+        "id": 1270334,
+        "name": "Bug Out: A Developer's Guide to the Apocalypse"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "adab1754-3ab5-4036-9d6d-882b7f0e2891",
+    "firstName": "Mike",
+    "lastName": "Irving",
+    "fullName": "Mike Irving",
+    "bio": "A professional developer for over 20 years, based in Macclesfield.\r\n\r\nFor the past 10+ years I have been heavily involved in mobile development, and have utilised  both Native code (Swift, Kotlin, Objective-C, Java) and Cross-Platform app development systems including Xamarin, .NET MAUI, Uno Platform and Cordova on different projects.\r\n\r\nA constant in my journey has been the use of C# / .NET. I also do web development work, and I am equally happy working front-end in HTML, CSS and JavaScript.\r\n\r\nMicrosoft MVP. Co-organiser of Dot Net North and Macc Tech.\r\n\r\nRegular speaker and presenter.",
+    "tagLine": "Cross-platform Software Developer. Speaker. Microsoft MVP. Co-organiser of Dot Net North and Macc Tech",
+    "profilePicture": "https://cdn.sessionize.com/image/dabb-400o400o1-h5aHgH3ViGFDAgDaSAfyCQ.jpg",
+    "sessions": [
+      {
+        "id": 1242487,
+        "name": ".NET, IoT and Hedgehogs!"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c70bbd79-238d-425f-a2b0-0368b6987fae",
+    "firstName": "Oliver",
+    "lastName": "Broomhall",
+    "fullName": "Oliver Broomhall",
+    "bio": "First time speaker, but long time NorDevCon lurker.\r\nIntroduced to Peter Jackson's adaptation of the Lord of the Rings at a young age, became a software engineer later on, and have now brought the two together.",
+    "tagLine": "Software Engineer and Lord of the Rings Enthusiast",
+    "profilePicture": "https://cdn.sessionize.com/image/1c51-400o400o1-DB3aUmNndLoRZcZSYExAaN.jpg",
+    "sessions": [
+      {
+        "id": 1344227,
+        "name": "Delving too greedily and too deep into LOTR"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6339b5ab-87bf-4eee-a53d-ca76a72fa02b",
+    "firstName": "Osama",
+    "lastName": "Okunbo",
+    "fullName": "Osama Okunbo",
+    "bio": "Osama Okunbo is a Security and Software Engineer  who consults with startups and scaleups on cloud-native security, Kubernetes, and compliance. Before working in tech he competed as a professional Judoka and studied Sports Science, eventually transitioning into software engineering through game development before finding his way into cloud security and DevSecOps. He leads security engineering at Immibuddy, a Canadian immigration SaaS platform, and holds consulting clients in fintech and retail. He is the author of Hello Fraud: Why You Feel Like an Impostor in Tech and How to Fix It and holds an MSc in Cybersecurity from the University of Suffolk. He spoke at Manchester Tech Festival 2025 on agentic AI in cybersecurity.",
+    "tagLine": "Security Engineer, Immibuddy",
+    "profilePicture": "https://cdn.sessionize.com/image/3401-400o400o1-VSDPAv8Qnz7X2p8TfVxAj7.jpg",
+    "sessions": [
+      {
+        "id": 1293758,
+        "name": "Why Security Sucks, and How I Made Mine Suck Less"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "3222d575-8651-4e9e-a13c-60fb13f6fe70",
+    "firstName": "Paul",
+    "lastName": "Grenyer",
+    "fullName": "Paul Grenyer",
+    "bio": "Husband, father, software engineer, metaller, Paul has been writing software for over 35 years and professionally for more than 20. In that time he has worked for and in all sorts of companies from two man startups to world famous investment banks and insurance companies. He has built and run three limited companies, none of which made him a millionaire and two of which threatened his sanity on more than one occasion.\r\n\r\nPaul was a founding member of both SyncNorwich and Norfolk Developers, two of the most successful tech and startup based community groups in the East. He created and chaired the hugely successful Norfolk Developers Conference (nor(DEV):con) for seven years bringing in speakers and delegates in the sphere of software engineering from around the globe.\r\n\r\nPaul is currently a Senior Team Lead at Haven (yes, the holiday people). He loathes the word Entrepreneur, not least because he struggles to spell it and it reminds him of Del Boy from the 80s sitcom Only Fools and Horses. He sees Entrepreneurship as a side effect of the creative process of problem solving, rather than a career path in its own right.\r\n\r\nDespite having dealt with the world of business from directors of the board down, Paul has kept both feet firmly on the ground even when his head has been in the clouds with healthy doses of Heavy Metal, Science Fiction and Formula One and long hair until it started falling out in 2013.\r\n\r\nOh, and he loves good tea too!\r\n",
+    "tagLine": "Engineering Team Lead at Haven",
+    "profilePicture": "https://cdn.sessionize.com/image/21c0-400o400o1-wW4UcxM9W6cHrGF9FvcxtV.jpg",
+    "sessions": [
+      {
+        "id": 1230597,
+        "name": "Back to Basics: Why the principles that built our industry still matter today"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "c0c7c4e5-0c95-45ae-a120-31eb8e804d52",
+    "firstName": "Robert",
+    "lastName": "Aboukhalil",
+    "fullName": "Robert Aboukhalil",
+    "bio": "Robert is a bioinformatics software engineer who builds interactive web applications for bioinformatics analysis and visualization. He's the author of the book Level up with WebAssembly. He currently lives in Copenhagen, Denmark.",
+    "tagLine": "Co-founder, OMGenomics Labs",
+    "profilePicture": "https://cdn.sessionize.com/image/9a3c-400o400o1-HPxKFWcf8UjTHJWjKV4YKQ.jpg",
+    "sessions": [
+      {
+        "id": 1345268,
+        "name": "You can do that in a browser?!"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "0fbc9108-c2fa-431c-949e-ef23f61a156e",
+    "firstName": "Sam",
+    "lastName": "Greenwood",
+    "fullName": "Sam Greenwood",
+    "bio": "Energy engineer turned data specialist then cloud data consultant and lead engineer. Nowadays providing independent consulting and contracting services to those with big (and small, but valuable) data problems.",
+    "tagLine": "Data Solutions Consultant",
+    "profilePicture": "https://cdn.sessionize.com/image/fec7-400o400o1-pw4K7hjPowpAiLqCQWc58y.jpg",
+    "sessions": [
+      {
+        "id": 1348171,
+        "name": "10 Years of Data Engineering with Python"
+      }
+    ],
+    "isTopSpeaker": true,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "57a6afab-a8d6-4931-aed4-170fead2b587",
+    "firstName": "Stefan",
+    "lastName": "Cornea",
+    "fullName": "Stefan Cornea",
+    "bio": "Stefan Cornea is a software engineer at Signapse.AI, where he builds real-time, low-latency streaming systems in Go and Rust from RTMP and SRT ingest to HLS, DASH, and CMAF delivery. His work sits at the intersection of concurrency, distributed systems, and streaming protocols. He also leads GDG London, growing the local developer community through talks, workshops, and events, and speaks on Go and streaming.",
+    "tagLine": "Software Engineer @ Signapse.ai",
+    "profilePicture": "https://cdn.sessionize.com/image/9c01-400o400o1-Xoes5S4bUNKUdmTLHjV8as.png",
+    "sessions": [
+      {
+        "id": 1345691,
+        "name": "Clocks Lie: Time, Timestamps and Sync in Live Video"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "dd1835e4-cf2e-4122-b9d0-59f59914b5ee",
+    "firstName": "Thomas",
+    "lastName": "Endres",
+    "fullName": "Thomas Endres",
+    "bio": "Thomas Endres is a Managing Partner for TNG Technology Consulting in Munich. Besides his normal work for the company and the management of the customers he is creating various prototypes, including real-time deepfakes, an AI for generating presentations or various robotics showcases. He works on applications in the field of AI, robotics, AR/VR and teleoperation. Furthermore, he is involved in Open Source projects.\r\n\r\nThomas studied computer science at TU Munich and is a passionate software developer. As an Intel Software Innovator and Black Belt, he presents new technologies such as AI, AR/VR, and robotics worldwide. For this, he has received awards including a JavaOne Rockstar Award and several Best Speaker Awards.",
+    "tagLine": "Managing Partner, TNG Technology Consulting GmbH",
+    "profilePicture": "https://cdn.sessionize.com/image/250b-400o400o1-YwrL8yGtNvuvsCXvRBjMb1.jpg",
+    "sessions": [
+      {
+        "id": 1306935,
+        "name": "Skill issue: Teaching robots to play Counter-Strike with imitation learning"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  },
+  {
+    "id": "6777d59a-4f95-4b37-976b-4a12b0ebc146",
+    "firstName": "Tibor",
+    "lastName": "Kovács",
+    "fullName": "Tibor Kovács",
+    "bio": "Tibor Kovacs is a frontend engineer passionate about the evolving JavaScript ecosystem and the future of the web platform. He has spent the last several years working on large-scale enterprise applications across security, identity management, mobile SDKs, and e-commerce domains.\r\n\r\nHis work focuses on frontend architecture, performance optimization, developer experience, and modern web tooling — from design systems and testing infrastructure to rendering strategies and platform-level improvements.\r\n\r\nComing from the pre-AI era of software development, he values deep debugging skills as much as modern AI-assisted workflows.",
+    "tagLine": "Senior Frontend Engineer",
+    "profilePicture": "https://cdn.sessionize.com/image/9d48-400o400o1-SfEFtkBhTsAuTLvaZwkTJA.png",
+    "sessions": [
+      {
+        "id": 1337952,
+        "name": "We Made JavaScript Complicated Again"
+      }
+    ],
+    "isTopSpeaker": false,
+    "links": [],
+    "questionAnswers": [],
+    "categories": []
+  }
+]

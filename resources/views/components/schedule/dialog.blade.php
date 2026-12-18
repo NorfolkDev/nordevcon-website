@@ -1,6 +1,6 @@
 @props(['session'])
 
-<dialog class="w-full bg-transparent p-0 backdrop:bg-black backdrop:bg-opacity-50">
+<dialog class="w-full bg-transparent p-0 backdrop:bg-black/50">
     <form class="mx-auto max-w-7xl overflow-hidden rounded-md bg-wave-pink text-white shadow-md" method="dialog">
         <header class="flex justify-end p-4">
             <div class="flex-1">

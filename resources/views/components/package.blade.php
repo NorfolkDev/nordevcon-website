@@ -51,7 +51,7 @@
         <ul role="list" class="space-y-2">
             @foreach ($features as $feature)
                 <li class="flex items-start">
-                    <div class="flex-shrink-0">
+                    <div class="shrink-0">
                         <img
                             class="mt-1 h-4"
                             src="{{ Vite::asset("resources/img/poster-crab.png") }}"

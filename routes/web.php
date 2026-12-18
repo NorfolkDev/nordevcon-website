@@ -1,32 +1,16 @@
 <?php
 
-use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PageController;
+use App\Http\Controllers\SponsorEnquiryController;
 use Illuminate\Support\Facades\Route;
 
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider and all of them will
-| be assigned to the "web" middleware group. Make something great!
-|
-*/
+Route::view('/', 'home');
+Route::view('/about', 'about');
+Route::view('/attend', 'attend');
+Route::view('/conference', 'conference');
+Route::view('/volunteer', 'volunteer');
+Route::view('/sponsor', 'sponsor');
+Route::post('/sponsor', SponsorEnquiryController::class);
 
-Route::controller(HomeController::class)->group(function () {
-    Route::get('/', 'home');
-    Route::get('/schedule', 'schedule');
-
-    Route::get('/volunteer', 'volunteer');
-    Route::get('/sponsor', 'sponsor');
-    Route::post('/sponsor', 'submitForm');
-});
-
-Route::controller(PageController::class)->group(function () {
-    Route::get('/about', 'about');
-    Route::get('/conference', 'conference');
-    Route::get('/attend', 'attend');
-    Route::get('/speak', 'speak');
-});
+Route::get('/schedule', [PageController::class, 'schedule']);
+Route::get('/speak', [PageController::class, 'speak']);

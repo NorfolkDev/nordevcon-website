@@ -3,25 +3,29 @@
 namespace App\Http\Controllers;
 
 use App\Data\Timeline\TimelineItem;
+use App\Services\Sessionize;
+use Illuminate\Http\Request;
+use Illuminate\Support\Str;
+use Illuminate\View\View;
 
 class PageController extends Controller
 {
-    public function about()
+    /**
+     * A shareable, personalised schedule: /schedule?s=123,456
+     */
+    public function schedule(Request $request, Sessionize $sessionize): View
     {
-        return view('about');
+        $ids = Str::of($request->query('s', ''))->explode(',');
+
+        $sessions = $sessionize->schedule()->days
+            ->pluck('timeSlots')->flatten()
+            ->pluck('sessions')->flatten()
+            ->filter(fn ($session) => $ids->contains($session->id));
+
+        return view('schedule', compact('sessions'));
     }
 
-    public function conference()
-    {
-        return view('conference');
-    }
-
-    public function attend()
-    {
-        return view('attend');
-    }
-
-    public function speak()
+    public function speak(): View
     {
         $timeline = collect([
             [

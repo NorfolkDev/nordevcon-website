@@ -11,10 +11,9 @@ class TimelineItem
         public string $description,
         public Carbon $datetime,
         public ?string $href,
-    ) {
-    }
+    ) {}
 
-    static function make(array $data): self
+    public static function make(array $data): self
     {
         return new self(
             $data[0],

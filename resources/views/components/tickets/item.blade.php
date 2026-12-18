@@ -7,7 +7,7 @@
     "href",
 ])
 
-<div class="flex-1 flex-grow bg-white p-6 md:py-8">
+<div class="flex-1 grow bg-white p-6 md:py-8">
     <div>
         <h3
             class="text-md inline-flex rounded-full bg-indigo-100 px-4 py-1 font-semibold uppercase tracking-wide text-indigo-600"
@@ -36,7 +36,7 @@
     <ul class="space-y-4">
         @foreach ($features as $feature)
             <li class="flex items-start">
-                <div class="flex-shrink-0">
+                <div class="shrink-0">
                     <x-illustration.bulb />
                 </div>
                 <p class="ml-3 text-base text-gray-700">{{ $feature }}</p>

@@ -1,6 +1,6 @@
 <ol class="flex gap-1 lg:gap-4">
     <li
-        class="flex flex-grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
+        class="flex grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
     >
         <div class="h-4 sm:w-4" style="background-color: #c53030"></div>
         <label class="px-1 text-center text-sm lg:text-lg">
@@ -9,7 +9,7 @@
         </label>
     </li>
     <li
-        class="flex flex-grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
+        class="flex grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
     >
         <div class="h-4 sm:w-4" style="background-color: #4299e1"></div>
         <label class="px-1 text-center text-sm lg:text-lg">
@@ -18,7 +18,7 @@
         </label>
     </li>
     <li
-        class="flex flex-grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
+        class="flex grow flex-col gap-1 sm:flex-row sm:items-center lg:gap-2"
     >
         <div class="h-4 sm:w-4" style="background-color: #68d391"></div>
         <label class="px-1 text-center text-sm lg:text-lg">

@@ -59,7 +59,7 @@
                     Our Talk Selection Process
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Fair and Transparent
                 </p>
@@ -104,7 +104,7 @@
                     Our Commitment to Speakers
                 </h2>
                 <p
-                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl"
+                    class="mt-2 text-3xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-4xl sm:leading-10"
                 >
                     Support and Benefits
                 </p>
@@ -144,7 +144,7 @@
                     </li>
                 </ul>
                 <h3
-                    class="mt-4 text-2xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-3xl"
+                    class="mt-4 text-2xl font-extrabold leading-8 tracking-tight text-gray-900 sm:text-3xl sm:leading-9"
                 >
                     On-Site Support:
                 </h3>

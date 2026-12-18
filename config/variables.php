@@ -34,4 +34,6 @@ return [
     'location' => 'Norwich',
 
     'sessionize_id' => 'f50zsd1d',
+
+    'utm_campaign' => 'nordevcon2027',
 ];

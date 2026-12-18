@@ -9,7 +9,7 @@
         <div
             class="hidden h-full flex-col justify-center bg-wave-purple p-10 text-white lg:flex"
         >
-            <div class="flex flex-grow flex-col justify-end">
+            <div class="flex grow flex-col justify-end">
                 <h1 class="text-7xl font-black text-wave-orange">
                     @yield("code")
                 </h1>
@@ -18,7 +18,7 @@
                 </h2>
             </div>
 
-            <div class="flex flex-grow flex-col justify-end">
+            <div class="flex grow flex-col justify-end">
                 <img
                     width="400"
                     height="363"

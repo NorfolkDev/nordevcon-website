@@ -10,15 +10,15 @@
             trust and support; and are proud to feature them below.
         </p>
 
-        @unless ($sponsors->isEmpty())
+        @if ($elite->isNotEmpty() || $partners->isNotEmpty() || $associates->isNotEmpty())
             <ol class="flex flex-col gap-6">
                 <li>
                     <ol>
-                        @foreach ($sponsors->where('package', 'Elite') as $sponsor)
+                        @foreach ($elite as $sponsor)
                             <li class="grid rounded-md bg-indigo-100 p-4 lg:grid-cols-2 lg:items-center lg:gap-6 lg:p-12">
                                 <div>
                                     <label class="mb-4 inline-block rounded bg-wave-orange px-2 py-1 font-black text-white">
-                                        {{ $sponsor->package }} Sponsor
+                                        {{ $sponsor->package->getLabel() }} Sponsor
                                     </label>
 
                                     <h2 class="mb-6 text-3xl font-bold sm:text-4xl">
@@ -26,19 +26,16 @@
                                     </h2>
 
                                     <p>{{ $sponsor->description }}</p>
-                                    <div class="mt-8 flex gap-4">
-                                        <!-- Socials -->
-                                    </div>
 
-                                    <div>
-                                        <a href="{{ $sponsor->website }}?utm_source=nordevcon&utm_medium=website&utm_campaign=nordevcon2025"
+                                    <div class="mt-8">
+                                        <a href="{{ $sponsor->link }}"
                                             class="hover:ring-wave-orange-75 mt-4 rounded bg-wave-orange px-4 py-2 text-xl font-black text-white ring-4 ring-wave-orange/50 transition-all hover:ring-8">
                                             Find out more
                                         </a>
                                     </div>
                                 </div>
                                 <div class="col-span-1 row-start-1 flex justify-center px-8 py-8 lg:row-start-auto">
-                                    <img class="object-contain" src="{{ $sponsor->logo }}"
+                                    <img class="object-contain" src="{{ $sponsor->logo_url }}"
                                         alt="Logo for Elite Sponsor, {{ $sponsor->name }}" />
                                 </div>
                             </li>
@@ -47,10 +44,10 @@
                 </li>
                 <li>
                     <ol class="grid gap-6 lg:auto-rows-fr lg:grid-cols-2">
-                        @foreach ($sponsors->where('package', 'Partner') as $sponsor)
+                        @foreach ($partners as $sponsor)
                             <li class="rounded-md bg-indigo-100 px-8 py-8">
                                 <label class="mb-4 inline-block rounded bg-wave-orange px-2 py-1 font-black text-white">
-                                    {{ $sponsor->package }} Sponsor
+                                    {{ $sponsor->package->getLabel() }} Sponsor
                                 </label>
 
                                 <div class="flex grow flex-col">
@@ -58,18 +55,15 @@
                                         {{ $sponsor->name }}
                                     </h3>
                                     <div class="py-4">
-                                        <img class="mx-auto object-contain" src="{{ $sponsor->logo }}"
+                                        <img class="mx-auto object-contain" src="{{ $sponsor->logo_url }}"
                                             alt="Logo for Partner Sponsor, {{ $sponsor->name }}" />
                                     </div>
                                     <div class="grow">
                                         <p>{{ $sponsor->description }}</p>
                                     </div>
-                                    <div class="mt-8 flex gap-4">
-                                        <!-- Socials -->
-                                    </div>
 
-                                    <div>
-                                        <a href="{{ $sponsor->website }}?utm_source=nordevcon&utm_medium=website&utm_campaign=nordevcon2025"
+                                    <div class="mt-8">
+                                        <a href="{{ $sponsor->link }}"
                                             class="hover:ring-wave-orange-75 mt-4 rounded bg-wave-orange px-4 py-2 text-xl font-black text-white ring-4 ring-wave-orange/50 transition-all hover:ring-8">
                                             Find out more
                                         </a>
@@ -81,14 +75,14 @@
                 </li>
                 <li>
                     <ol class="grid auto-rows-fr grid-cols-3 gap-6 lg:grid-cols-4">
-                        @foreach ($sponsors->where('package', 'Associate') as $sponsor)
+                        @foreach ($associates as $sponsor)
                             <li class="col-span-1 flex rounded-md bg-indigo-100 px-8 py-8">
                                 <label class="sr-only">
-                                    {{ $sponsor->package }} Sponsor
+                                    {{ $sponsor->package->getLabel() }} Sponsor
                                 </label>
-                                <a href="{{ $sponsor->website }}?utm_source=nordevcon&utm_medium=website&utm_campaign=nordevcon2025"
+                                <a href="{{ $sponsor->link }}"
                                     class="flex justify-center">
-                                    <img class="object-contain" src="{{ $sponsor->logo }}"
+                                    <img class="object-contain" src="{{ $sponsor->logo_url }}"
                                         alt="Logo for Associate Sponsor, {{ $sponsor->name }}" />
                                 </a>
                             </li>
@@ -96,7 +90,7 @@
                     </ol>
                 </li>
             </ol>
-        @endunless
+        @endif
 
         <p class="text-center text-2xl text-indigo-100">
             Would you like to Sponsor East Anglia's biggest tech conference?
@@ -105,7 +99,7 @@
         </p>
 
         <p class="text-center text-2xl text-indigo-100">
-            nor(DEV): com is on the lookout for sponsors to contribute to the
+            nor(DEV): con is on the lookout for sponsors to contribute to the
             success of our innovative and inclusive tech conference. By becoming
             a sponsor, you play a crucial role in our community-driven event,
             helping us keep costs reasonable for attendees.

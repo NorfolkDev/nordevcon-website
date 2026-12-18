@@ -2,7 +2,7 @@
     <div class="relative sm:py-16">
         <div aria-hidden="true" class="hidden sm:block">
             <div
-                class="bg-move absolute inset-y-0 left-0 w-1/2 rounded-r-3xl bg-gradient-to-br from-wave-purple via-wave-pink to-wave-orange"
+                class="bg-move absolute inset-y-0 left-0 w-1/2 rounded-r-3xl bg-linear-to-br from-wave-purple via-wave-pink to-wave-orange"
             ></div>
             <svg
                 class="absolute left-1/2 top-8 -ml-3 text-wave-orange"
@@ -52,12 +52,12 @@
                         viewBox="0 0 1463 360"
                     >
                         <path
-                            class="text-slate-500 text-opacity-40"
+                            class="text-slate-500/40"
                             fill="currentColor"
                             d="M-82.673 72l1761.849 472.086-134.327 501.315-1761.85-472.086z"
                         />
                         <path
-                            class="text-slate-700 text-opacity-40"
+                            class="text-slate-700/40"
                             fill="currentColor"
                             d="M-217.088 544.086L1544.761 72l134.327 501.316-1761.849 472.086z"
                         />
@@ -95,7 +95,7 @@
                             <input
                                 id="cta-email"
                                 name="EMAIL"
-                                class="block w-full rounded-md border border-transparent px-5 py-3 text-base text-gray-900 placeholder-gray-500 shadow-sm focus:border-transparent focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-600"
+                                class="block w-full rounded-md border border-transparent bg-white px-5 py-3 text-base text-gray-900 shadow-xs placeholder:text-gray-500 focus:border-transparent focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-slate-600"
                                 placeholder="Enter your email"
                             />
                         </div>

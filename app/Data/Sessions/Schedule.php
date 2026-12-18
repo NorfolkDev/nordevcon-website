@@ -15,7 +15,7 @@ class Schedule
         //
     }
 
-    static function fromSessionize(array $data, Speakers $speakers): self
+    public static function fromSessionize(array $data, Speakers $speakers): self
     {
         return new self(collect($data)->map(fn (array $dayData) => Day::fromSessionize($dayData, $speakers)));
     }

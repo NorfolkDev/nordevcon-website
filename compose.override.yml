@@ -1,0 +1,37 @@
+# Local development: the working tree is bind-mounted over the baked-in code, so
+# edits show up without rebuilding. storage/app (including database.sqlite) is
+# your local ./storage/app, which git ignores.
+services:
+  app:
+    volumes:
+      - .:/var/www/html
+      - ./storage/app:/var/www/html/storage/app
+    # Laravel reads the mounted .env itself; the image's DB_* defaults still apply.
+    env_file: !reset []
+    environment:
+      PHP_OPCACHE_ENABLE: "0"
+      # Keep caches off in dev. Migrations stay on so a fresh checkout just works.
+      AUTORUN_LARAVEL_CONFIG_CACHE: "false"
+      AUTORUN_LARAVEL_ROUTE_CACHE: "false"
+
+  vite:
+    image: node:24-trixie-slim
+    working_dir: /var/www/html
+    volumes:
+      - .:/var/www/html
+      # Linux node_modules (Rolldown/Tailwind native binaries) kept apart from the host's.
+      - vite-node-modules:/var/www/html/node_modules
+    environment:
+      VITE_HOST: 0.0.0.0
+      VITE_PORT: ${VITE_PORT:-5173}
+      VITE_USE_POLLING: "true"
+    command:
+      - sh
+      - -c
+      - 'npm ci --no-audit --no-fund && exec npm run dev'
+    ports:
+      - "${VITE_PORT:-5173}:${VITE_PORT:-5173}"
+    restart: unless-stopped
+
+volumes:
+  vite-node-modules:

@@ -18,11 +18,11 @@ class TimeSlot
         //
     }
 
-    static function fromSessionize(array $data, Speakers $speakers): self
+    public static function fromSessionize(array $data, Speakers $speakers): self
     {
         return new self(
-            Str::replaceLast(":00", "", $data["slotStart"]),
-            collect($data["rooms"])->map(fn (array $room) => Session::fromSessionize($room, $speakers)),
+            Str::replaceLast(':00', '', $data['slotStart']),
+            collect($data['rooms'])->map(fn (array $room) => Session::fromSessionize($room, $speakers)),
         );
     }
 }

@@ -1,0 +1,2472 @@
+[
+  {
+    "date": "2027-02-25T00:00:00",
+    "isDefault": true,
+    "rooms": [
+      {
+        "id": 83815,
+        "name": "Main Auditorium",
+        "sessions": [
+          {
+            "id": "5678a3b8-24fa-43a3-b21c-992eb5b93720",
+            "title": "Registration",
+            "description": null,
+            "startsAt": "2027-02-25T10:00:00",
+            "endsAt": "2027-02-25T10:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "47cce9e5-27c4-4cf2-9f0b-4217bf743119",
+            "title": "Welcome and Introduction",
+            "description": null,
+            "startsAt": "2027-02-25T10:45:00",
+            "endsAt": "2027-02-25T11:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "5a687d34-4e61-49a7-8a78-4024a78b4269",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-25T11:15:00",
+            "endsAt": "2027-02-25T12:00:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "b3b9fea5-bc9b-4e83-8c6c-ac4c246a3a50",
+            "title": "Lunch",
+            "description": null,
+            "startsAt": "2027-02-25T12:00:00",
+            "endsAt": "2027-02-25T13:00:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1230597",
+            "title": "Back to Basics: Why the principles that built our industry still matter today",
+            "description": "There are only three things certain in life: death, taxes, and constant change in software.\r\n\r\nFor decades, we’ve tried to limit that change. Up‑front design and predictive methodologies promised control, but too often delivered the wrong software for the user.\r\n\r\nIn the late 90s, Kent Beck urged us to embrace change through methodologies like Extreme Programming and concrete practices such as Test‑Driven Development. These weren’t trends, they were reminders of fundamentals we already knew.\r\n\r\nDesign behind interfaces. Keep responsibilities narrow. Make dependencies replaceable.\r\n\r\nThese boundaries matter, from functions and classes to services, systems, and infrastructure. These ideas have been with us since the 60s and 70s. The challenge isn’t invention, it’s remembering to apply them all the time and everywhere.\r\n\r\nWe can’t do much about death or taxes, but we can remember how to make software easier to change.\r\n\r\nAttend this session to rediscover the timeless principles that make software resilient. You’ll leave with practical reminders you can apply immediately, so your systems evolve gracefully, no matter what the future throws at them.\r\n\r\nMotivation\r\n\r\nModern software teams often talk fluently about delivery, scale, and velocity, yet struggle to consistently apply basic design concepts that manage change. \r\n\r\nThe result is not a lack of progress, but a quiet erosion of engineering fundamentals. This talk aims to make those principles explicit again, relevant again, and usable at every level of a system, from top to bottom.\r\n",
+            "startsAt": "2027-02-25T13:00:00",
+            "endsAt": "2027-02-25T13:45:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "3222d575-8651-4e9e-a13c-60fb13f6fe70",
+                "name": "Paul Grenyer"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1337952",
+            "title": "We Made JavaScript Complicated Again",
+            "description": "Frontend development was supposed to get simpler. Instead, we ended up with hydration, resumability, islands, signals, meta-frameworks, edge runtimes, new compilers, and tools that promise to make our JavaScript faster by… writing less JavaScript.\r\n\r\nSo what happened?\r\n\r\nThis talk takes a look at the strange evolution of the modern JavaScript ecosystem — and the problems that keep driving it forward.\r\n\r\nWe’ll also look at the other side of the equation: developer experience. From WebContainers and Vite to Oxc, Vitest and the TypeScript compiler moving to Go, the ecosystem is optimizing not only for faster applications, but for faster developers.\r\n\r\nAlong the way, we’ll revisit a few once-hyped JavaScript trends that didn’t quite survive the journey.\r\n\r\nThe result is an occasionally weird, but surprisingly coherent ecosystem.",
+            "startsAt": "2027-02-25T13:45:00",
+            "endsAt": "2027-02-25T14:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "6777d59a-4f95-4b37-976b-4a12b0ebc146",
+                "name": "Tibor Kovács"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "743652fa-03fc-4a3b-9a3c-da5caaf4b72e",
+            "title": "Break",
+            "description": null,
+            "startsAt": "2027-02-25T14:30:00",
+            "endsAt": "2027-02-25T14:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1242487",
+            "title": ".NET, IoT and Hedgehogs!",
+            "description": "Using C# / .NET Technologies and IoT to curate and automate video footage of garden hedgehogs.\r\n\r\nAn experimental journey through device access, cloud storage, serverless functions, and a public website.\r\n\r\nWith an insight into problem-solving changes necessary to bring the code cross-platform to run on Linux on a Raspberry Pi.",
+            "startsAt": "2027-02-25T14:45:00",
+            "endsAt": "2027-02-25T15:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "adab1754-3ab5-4036-9d6d-882b7f0e2891",
+                "name": "Mike Irving"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1320797",
+            "title": "Using the ESP32 and DotNET NanoFramework to secure Aircraft",
+            "description": "Light aircraft are expensive bits of kit, and the priciest component by far is the engine — usually somewhere between £30–£50K. So imagine discovering that your aircraft’s engine has been stolen. Now imagine that, during the investigation, that same engine turns up in a war zone bolted onto a large drone. How would you feel then…\r\n\r\nThis isn’t a hypothetical. I have friends who’ve been through exactly this. And unlike cars with noisy alarms sitting on your driveway, aircraft tend to live in a hangar tucked away in a corner of an airfield — no power, no internet, and basically no security. So, being the resident techy IoT guy, I got asked the obvious question: is there anything we can do about this?\r\n\r\nThis talk walks through how I’ve used .NET C# on a tiny IoT board running nanoFramework, combined with the power of Azure, to bring real security to light aircraft. We’ll look at the ideas behind the solution, why certain choices were made, and then dig into  the code, the Azure stack, and the current (very alpha) state of the project. I’ll also cover what’s planned next, including a MAUI mobile app and Azure-based messaging.\r\n\r\nSo come along, join the fight against stolen engines, and let’s make life a lot harder for the bad guys.",
+            "startsAt": "2027-02-25T15:30:00",
+            "endsAt": "2027-02-25T16:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "3a76506a-5c6c-4118-937b-6f7b6eefa975",
+                "name": "Clifford Agius"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "557151d5-dd09-45a2-86e0-c406e4959561",
+            "title": "Break",
+            "description": null,
+            "startsAt": "2027-02-25T16:15:00",
+            "endsAt": "2027-02-25T16:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1280122",
+            "title": "How I Escaped the Token Bill and Moved to Local AI",
+            "description": "Most developers and businesses default to cloud AI without questioning the cost, the privacy tradeoffs, or the dependency it creates. As usage grows, the token bill grows with it, and switching later feels like a bigger project than it should be.\r\n\r\nIn this session, I'll show how I moved my own AI-assisted development workflow from 100% cloud to 90% local, as a full-time freelancer relying on AI daily for real client work. This wasn't a weekend experiment. It required picking the right hardware, choosing models that actually perform well locally, and rebuilding habits around tools I used to take for granted.\r\n\r\nI'll walk through how I evaluated whether local AI made sense for my workload, how I set up the infrastructure (hardware, models, and tooling), and how I integrated it into my daily development flow. Along the way, I'll share the real benefits, the genuine downsides, and where cloud still wins.\r\n\r\nThis session is for developers and IT business owners who want to explore local AI. You'll leave with a practical framework for deciding if local AI fits your needs, and a step-by-step path to make the switch yourself.",
+            "startsAt": "2027-02-25T16:30:00",
+            "endsAt": "2027-02-25T17:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "c3c152a7-494c-412e-9580-1ea415e4411c",
+                "name": "Hans Muns"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1308342",
+            "title": "The Map Is the Easy Part: Building a Useful Geospatial Application",
+            "description": "Putting buildings on a map is easy. Making that map answer useful questions is where the engineering begins.\r\n\r\nUsing a live building application, I’ll explore how geospatial data moves from database queries into an interactive experience. We’ll cover modelling locations, proximity and boundary queries, combining geography with other attributes, and the design choices that keep the interface useful.\r\n\r\nAttendees will leave with practical patterns for building location-aware applications—and a clearer idea of when geospatial functionality is genuinely valuable.\r\n\r\nCrateDB powers the demonstration, but the techniques apply across databases and application stacks.",
+            "startsAt": "2027-02-25T17:15:00",
+            "endsAt": "2027-02-25T18:00:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "9b2c3969-dc5d-4fdc-a015-e1092ee2679d",
+                "name": "Daryl Dudey"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "ada95e7f-28d7-4d5d-a500-bd97420ce353",
+            "title": "Conference Social",
+            "description": null,
+            "startsAt": "2027-02-25T18:00:00",
+            "endsAt": "2027-02-25T22:00:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      },
+      {
+        "id": 83816,
+        "name": "Conference Room 1",
+        "sessions": [
+          {
+            "id": "551b8beb-7fd4-42e8-b7ba-1dfa948142c2",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-25T13:00:00",
+            "endsAt": "2027-02-25T13:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1347443",
+            "title": "Knowledge Sharing: Show Your Workings!",
+            "description": "At school it's drummed into us from a young age to \"show your workings\", especially when it comes to exam season. Once we enter the workplace though we tend to forget about sharing the journey and simply cut to the chase and only present what we've produced or discovered. While the outcome may hold the most value, sharing the path we took also has its benefits.\r\n\r\nThis talk looks at various points in the delivery pipeline where showing your workings can help provide opportunities for improvement, such as learning about the code or techniques, reducing friction during delivery, and automation of manual practices.",
+            "startsAt": "2027-02-25T13:45:00",
+            "endsAt": "2027-02-25T14:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "48de55ba-3787-48e9-a36a-01756f4c6ab8",
+                "name": "Chris Oldwood"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1345691",
+            "title": "Clocks Lie: Time, Timestamps and Sync in Live Video",
+            "description": "Every live stream is secretly a clock problem. The camera has one clock, the encoder another, the viewer's player a third, and none of them agrees. Get it slightly wrong and audio drifts off the lips, streams stall or two viewers see the same \"live\" moment seconds apart. This talk is a backend engineer's tour of how time actually works inside live video.\r\n\r\nWe'll unpack presentation and decode timestamps (PTS and DTS), the 90kHz media clock, wall-clock versus media time and why drift is inevitable rather than a bug. Then the fixes: how sync is kept, how players correct and where it all falls apart. I'll show it with a small Go tool that visualises timestamps and lets me inject drift live so you can watch sync break and recover.\r\n\r\nNo prior video knowledge needed. If you've ever wondered why a stream lags behind \"live,\" this explains it.",
+            "startsAt": "2027-02-25T14:45:00",
+            "endsAt": "2027-02-25T15:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "57a6afab-a8d6-4931-aed4-170fead2b587",
+                "name": "Stefan Cornea"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1283102",
+            "title": "Building for the (digital) Illiterate users",
+            "description": "We are living in a society where we are praised for being smart. Smart people are the ones who get the best jobs, the best houses and the best cars. But what about the people who are not that smart? The people who struggle with reading, writing and understanding complex information?\r\n\r\nFor more than a decade I am building in-house software in a center for people with cognitive disabilities. People who are not able to read and write, people who are not able to understand complex information aren't able to use a computer in a normal way.\r\n\r\nAlthough those people don't use apps and computers in the same way as most people do, in a digital world it is important that they can perform some digital tasks if they want to participate in a inclusive society. Since the years 2000 there is a disability inclusive approach that makes it possible for those people to stay away from specialized institutions and clinics. This is the way to go to give them the same quality of life as most people have.\r\n\r\nIn this talk I teach you how I build software to include those people. I will guide you to principles of color-by-function, images and iconography, text simplification, text-to-speech and tangibility. You'll learn how to use those methodologies to build software that helps to include those wonderful people with cognitive disabilities.",
+            "startsAt": "2027-02-25T15:30:00",
+            "endsAt": "2027-02-25T16:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "67a075a3-a111-4116-bd44-a25a01485959",
+                "name": "Dennie Declercq"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      },
+      {
+        "id": 83817,
+        "name": "Conference Room 2",
+        "sessions": [
+          {
+            "id": "1348122",
+            "title": "Introducing C++",
+            "description": "C++ has been around for many years and has a reputation of being unsafe and a difficult language to learn. I'll attempt to debunk these myths and I'll give you an overview of how to get started, using a few simple code examples. You will learn why C++ matters, glimpsing its use in libraries like CPython, and be able to understand some basics of C++.  Having a high-level understanding of compiled language is useful, particularly if you are only used to interpreted languages like Python. C++ can be safe, fast and inspiring. Come find out more.",
+            "startsAt": "2027-02-25T13:00:00",
+            "endsAt": "2027-02-25T13:45:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "f1cad341-5e14-460e-ae1a-7263b4a7852b",
+                "name": "Frances Buontempo"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1341219",
+            "title": "Magical journey through regex engine internals",
+            "description": "How does computer know that `^\\w+\\d$` should match \"java8\" but not  \"jvm15\"?  There must be some magic that allows a computer to recognise that certain strings match the pattern, right? Yes and we, geeks, love learning how such magic works! \r\n\r\nJoin me on a highly technical journey through the internals of regex engines. First, we will analyse ancient scripts explaining the theory - finite automata and regular languages. Then we will hack through thickets of various regex flavours to arrive at the cave of regular expression engine where we'll explore deep recesses of performance corner-cases. To add a bit of an adventure we'll intentionally fall into a trap of exponentially slow patterns and crash a real app. Finally, we'll read inscriptions left by the survivors of Stackoverflow and Cloudflare outages, both caused by regular expressions. \r\n\r\nIt's a geeky talk and you'll learn geeky stuff: how a small and neat language of regular expression is implemented and interpreted. But it's not all in vain: you'll be able to optimise the performance of regular expressions and prevent your app from being killed by a badly-crafted regex.\r\n",
+            "startsAt": "2027-02-25T13:45:00",
+            "endsAt": "2027-02-25T14:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "b5804083-348b-4728-ad0d-905e22f4cde9",
+                "name": "Maciej Rząsa"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "cb84a028-20fe-4a5a-b7ed-6eca8a42920b",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-25T14:45:00",
+            "endsAt": "2027-02-25T15:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "9cb34845-7978-4036-9917-ce069b87759c",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-25T15:30:00",
+            "endsAt": "2027-02-25T16:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      }
+    ],
+    "timeSlots": [
+      {
+        "slotStart": "10:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "5678a3b8-24fa-43a3-b21c-992eb5b93720",
+              "title": "Registration",
+              "description": null,
+              "startsAt": "2027-02-25T10:00:00",
+              "endsAt": "2027-02-25T10:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "10:45:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "47cce9e5-27c4-4cf2-9f0b-4217bf743119",
+              "title": "Welcome and Introduction",
+              "description": null,
+              "startsAt": "2027-02-25T10:45:00",
+              "endsAt": "2027-02-25T11:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "11:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "5a687d34-4e61-49a7-8a78-4024a78b4269",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-25T11:15:00",
+              "endsAt": "2027-02-25T12:00:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "12:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "b3b9fea5-bc9b-4e83-8c6c-ac4c246a3a50",
+              "title": "Lunch",
+              "description": null,
+              "startsAt": "2027-02-25T12:00:00",
+              "endsAt": "2027-02-25T13:00:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "13:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1230597",
+              "title": "Back to Basics: Why the principles that built our industry still matter today",
+              "description": "There are only three things certain in life: death, taxes, and constant change in software.\r\n\r\nFor decades, we’ve tried to limit that change. Up‑front design and predictive methodologies promised control, but too often delivered the wrong software for the user.\r\n\r\nIn the late 90s, Kent Beck urged us to embrace change through methodologies like Extreme Programming and concrete practices such as Test‑Driven Development. These weren’t trends, they were reminders of fundamentals we already knew.\r\n\r\nDesign behind interfaces. Keep responsibilities narrow. Make dependencies replaceable.\r\n\r\nThese boundaries matter, from functions and classes to services, systems, and infrastructure. These ideas have been with us since the 60s and 70s. The challenge isn’t invention, it’s remembering to apply them all the time and everywhere.\r\n\r\nWe can’t do much about death or taxes, but we can remember how to make software easier to change.\r\n\r\nAttend this session to rediscover the timeless principles that make software resilient. You’ll leave with practical reminders you can apply immediately, so your systems evolve gracefully, no matter what the future throws at them.\r\n\r\nMotivation\r\n\r\nModern software teams often talk fluently about delivery, scale, and velocity, yet struggle to consistently apply basic design concepts that manage change. \r\n\r\nThe result is not a lack of progress, but a quiet erosion of engineering fundamentals. This talk aims to make those principles explicit again, relevant again, and usable at every level of a system, from top to bottom.\r\n",
+              "startsAt": "2027-02-25T13:00:00",
+              "endsAt": "2027-02-25T13:45:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "3222d575-8651-4e9e-a13c-60fb13f6fe70",
+                  "name": "Paul Grenyer"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "551b8beb-7fd4-42e8-b7ba-1dfa948142c2",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-25T13:00:00",
+              "endsAt": "2027-02-25T13:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1348122",
+              "title": "Introducing C++",
+              "description": "C++ has been around for many years and has a reputation of being unsafe and a difficult language to learn. I'll attempt to debunk these myths and I'll give you an overview of how to get started, using a few simple code examples. You will learn why C++ matters, glimpsing its use in libraries like CPython, and be able to understand some basics of C++.  Having a high-level understanding of compiled language is useful, particularly if you are only used to interpreted languages like Python. C++ can be safe, fast and inspiring. Come find out more.",
+              "startsAt": "2027-02-25T13:00:00",
+              "endsAt": "2027-02-25T13:45:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "f1cad341-5e14-460e-ae1a-7263b4a7852b",
+                  "name": "Frances Buontempo"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "13:45:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1337952",
+              "title": "We Made JavaScript Complicated Again",
+              "description": "Frontend development was supposed to get simpler. Instead, we ended up with hydration, resumability, islands, signals, meta-frameworks, edge runtimes, new compilers, and tools that promise to make our JavaScript faster by… writing less JavaScript.\r\n\r\nSo what happened?\r\n\r\nThis talk takes a look at the strange evolution of the modern JavaScript ecosystem — and the problems that keep driving it forward.\r\n\r\nWe’ll also look at the other side of the equation: developer experience. From WebContainers and Vite to Oxc, Vitest and the TypeScript compiler moving to Go, the ecosystem is optimizing not only for faster applications, but for faster developers.\r\n\r\nAlong the way, we’ll revisit a few once-hyped JavaScript trends that didn’t quite survive the journey.\r\n\r\nThe result is an occasionally weird, but surprisingly coherent ecosystem.",
+              "startsAt": "2027-02-25T13:45:00",
+              "endsAt": "2027-02-25T14:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "6777d59a-4f95-4b37-976b-4a12b0ebc146",
+                  "name": "Tibor Kovács"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1347443",
+              "title": "Knowledge Sharing: Show Your Workings!",
+              "description": "At school it's drummed into us from a young age to \"show your workings\", especially when it comes to exam season. Once we enter the workplace though we tend to forget about sharing the journey and simply cut to the chase and only present what we've produced or discovered. While the outcome may hold the most value, sharing the path we took also has its benefits.\r\n\r\nThis talk looks at various points in the delivery pipeline where showing your workings can help provide opportunities for improvement, such as learning about the code or techniques, reducing friction during delivery, and automation of manual practices.",
+              "startsAt": "2027-02-25T13:45:00",
+              "endsAt": "2027-02-25T14:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "48de55ba-3787-48e9-a36a-01756f4c6ab8",
+                  "name": "Chris Oldwood"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1341219",
+              "title": "Magical journey through regex engine internals",
+              "description": "How does computer know that `^\\w+\\d$` should match \"java8\" but not  \"jvm15\"?  There must be some magic that allows a computer to recognise that certain strings match the pattern, right? Yes and we, geeks, love learning how such magic works! \r\n\r\nJoin me on a highly technical journey through the internals of regex engines. First, we will analyse ancient scripts explaining the theory - finite automata and regular languages. Then we will hack through thickets of various regex flavours to arrive at the cave of regular expression engine where we'll explore deep recesses of performance corner-cases. To add a bit of an adventure we'll intentionally fall into a trap of exponentially slow patterns and crash a real app. Finally, we'll read inscriptions left by the survivors of Stackoverflow and Cloudflare outages, both caused by regular expressions. \r\n\r\nIt's a geeky talk and you'll learn geeky stuff: how a small and neat language of regular expression is implemented and interpreted. But it's not all in vain: you'll be able to optimise the performance of regular expressions and prevent your app from being killed by a badly-crafted regex.\r\n",
+              "startsAt": "2027-02-25T13:45:00",
+              "endsAt": "2027-02-25T14:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "b5804083-348b-4728-ad0d-905e22f4cde9",
+                  "name": "Maciej Rząsa"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "14:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "743652fa-03fc-4a3b-9a3c-da5caaf4b72e",
+              "title": "Break",
+              "description": null,
+              "startsAt": "2027-02-25T14:30:00",
+              "endsAt": "2027-02-25T14:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "14:45:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1242487",
+              "title": ".NET, IoT and Hedgehogs!",
+              "description": "Using C# / .NET Technologies and IoT to curate and automate video footage of garden hedgehogs.\r\n\r\nAn experimental journey through device access, cloud storage, serverless functions, and a public website.\r\n\r\nWith an insight into problem-solving changes necessary to bring the code cross-platform to run on Linux on a Raspberry Pi.",
+              "startsAt": "2027-02-25T14:45:00",
+              "endsAt": "2027-02-25T15:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "adab1754-3ab5-4036-9d6d-882b7f0e2891",
+                  "name": "Mike Irving"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1345691",
+              "title": "Clocks Lie: Time, Timestamps and Sync in Live Video",
+              "description": "Every live stream is secretly a clock problem. The camera has one clock, the encoder another, the viewer's player a third, and none of them agrees. Get it slightly wrong and audio drifts off the lips, streams stall or two viewers see the same \"live\" moment seconds apart. This talk is a backend engineer's tour of how time actually works inside live video.\r\n\r\nWe'll unpack presentation and decode timestamps (PTS and DTS), the 90kHz media clock, wall-clock versus media time and why drift is inevitable rather than a bug. Then the fixes: how sync is kept, how players correct and where it all falls apart. I'll show it with a small Go tool that visualises timestamps and lets me inject drift live so you can watch sync break and recover.\r\n\r\nNo prior video knowledge needed. If you've ever wondered why a stream lags behind \"live,\" this explains it.",
+              "startsAt": "2027-02-25T14:45:00",
+              "endsAt": "2027-02-25T15:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "57a6afab-a8d6-4931-aed4-170fead2b587",
+                  "name": "Stefan Cornea"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "cb84a028-20fe-4a5a-b7ed-6eca8a42920b",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-25T14:45:00",
+              "endsAt": "2027-02-25T15:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "15:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1320797",
+              "title": "Using the ESP32 and DotNET NanoFramework to secure Aircraft",
+              "description": "Light aircraft are expensive bits of kit, and the priciest component by far is the engine — usually somewhere between £30–£50K. So imagine discovering that your aircraft’s engine has been stolen. Now imagine that, during the investigation, that same engine turns up in a war zone bolted onto a large drone. How would you feel then…\r\n\r\nThis isn’t a hypothetical. I have friends who’ve been through exactly this. And unlike cars with noisy alarms sitting on your driveway, aircraft tend to live in a hangar tucked away in a corner of an airfield — no power, no internet, and basically no security. So, being the resident techy IoT guy, I got asked the obvious question: is there anything we can do about this?\r\n\r\nThis talk walks through how I’ve used .NET C# on a tiny IoT board running nanoFramework, combined with the power of Azure, to bring real security to light aircraft. We’ll look at the ideas behind the solution, why certain choices were made, and then dig into  the code, the Azure stack, and the current (very alpha) state of the project. I’ll also cover what’s planned next, including a MAUI mobile app and Azure-based messaging.\r\n\r\nSo come along, join the fight against stolen engines, and let’s make life a lot harder for the bad guys.",
+              "startsAt": "2027-02-25T15:30:00",
+              "endsAt": "2027-02-25T16:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "3a76506a-5c6c-4118-937b-6f7b6eefa975",
+                  "name": "Clifford Agius"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1283102",
+              "title": "Building for the (digital) Illiterate users",
+              "description": "We are living in a society where we are praised for being smart. Smart people are the ones who get the best jobs, the best houses and the best cars. But what about the people who are not that smart? The people who struggle with reading, writing and understanding complex information?\r\n\r\nFor more than a decade I am building in-house software in a center for people with cognitive disabilities. People who are not able to read and write, people who are not able to understand complex information aren't able to use a computer in a normal way.\r\n\r\nAlthough those people don't use apps and computers in the same way as most people do, in a digital world it is important that they can perform some digital tasks if they want to participate in a inclusive society. Since the years 2000 there is a disability inclusive approach that makes it possible for those people to stay away from specialized institutions and clinics. This is the way to go to give them the same quality of life as most people have.\r\n\r\nIn this talk I teach you how I build software to include those people. I will guide you to principles of color-by-function, images and iconography, text simplification, text-to-speech and tangibility. You'll learn how to use those methodologies to build software that helps to include those wonderful people with cognitive disabilities.",
+              "startsAt": "2027-02-25T15:30:00",
+              "endsAt": "2027-02-25T16:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "67a075a3-a111-4116-bd44-a25a01485959",
+                  "name": "Dennie Declercq"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "9cb34845-7978-4036-9917-ce069b87759c",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-25T15:30:00",
+              "endsAt": "2027-02-25T16:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "16:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "557151d5-dd09-45a2-86e0-c406e4959561",
+              "title": "Break",
+              "description": null,
+              "startsAt": "2027-02-25T16:15:00",
+              "endsAt": "2027-02-25T16:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "16:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1280122",
+              "title": "How I Escaped the Token Bill and Moved to Local AI",
+              "description": "Most developers and businesses default to cloud AI without questioning the cost, the privacy tradeoffs, or the dependency it creates. As usage grows, the token bill grows with it, and switching later feels like a bigger project than it should be.\r\n\r\nIn this session, I'll show how I moved my own AI-assisted development workflow from 100% cloud to 90% local, as a full-time freelancer relying on AI daily for real client work. This wasn't a weekend experiment. It required picking the right hardware, choosing models that actually perform well locally, and rebuilding habits around tools I used to take for granted.\r\n\r\nI'll walk through how I evaluated whether local AI made sense for my workload, how I set up the infrastructure (hardware, models, and tooling), and how I integrated it into my daily development flow. Along the way, I'll share the real benefits, the genuine downsides, and where cloud still wins.\r\n\r\nThis session is for developers and IT business owners who want to explore local AI. You'll leave with a practical framework for deciding if local AI fits your needs, and a step-by-step path to make the switch yourself.",
+              "startsAt": "2027-02-25T16:30:00",
+              "endsAt": "2027-02-25T17:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "c3c152a7-494c-412e-9580-1ea415e4411c",
+                  "name": "Hans Muns"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "17:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1308342",
+              "title": "The Map Is the Easy Part: Building a Useful Geospatial Application",
+              "description": "Putting buildings on a map is easy. Making that map answer useful questions is where the engineering begins.\r\n\r\nUsing a live building application, I’ll explore how geospatial data moves from database queries into an interactive experience. We’ll cover modelling locations, proximity and boundary queries, combining geography with other attributes, and the design choices that keep the interface useful.\r\n\r\nAttendees will leave with practical patterns for building location-aware applications—and a clearer idea of when geospatial functionality is genuinely valuable.\r\n\r\nCrateDB powers the demonstration, but the techniques apply across databases and application stacks.",
+              "startsAt": "2027-02-25T17:15:00",
+              "endsAt": "2027-02-25T18:00:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "9b2c3969-dc5d-4fdc-a015-e1092ee2679d",
+                  "name": "Daryl Dudey"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "18:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "ada95e7f-28d7-4d5d-a500-bd97420ce353",
+              "title": "Conference Social",
+              "description": null,
+              "startsAt": "2027-02-25T18:00:00",
+              "endsAt": "2027-02-25T22:00:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2027-02-26T00:00:00",
+    "isDefault": false,
+    "rooms": [
+      {
+        "id": 83815,
+        "name": "Main Auditorium",
+        "sessions": [
+          {
+            "id": "141685ca-9f02-4ead-826e-76ddac83a1b7",
+            "title": "Registration",
+            "description": null,
+            "startsAt": "2027-02-26T08:30:00",
+            "endsAt": "2027-02-26T09:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "def254e7-7f46-4a25-84b8-0a9af9393271",
+            "title": "Welcome and Introductions",
+            "description": null,
+            "startsAt": "2027-02-26T09:15:00",
+            "endsAt": "2027-02-26T09:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "5f58f2f8-88b9-4ede-b68c-b274d46b3378",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T09:30:00",
+            "endsAt": "2027-02-26T10:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "a940a48f-d1f3-439e-8d81-f61bf96a96bd",
+            "title": "Break",
+            "description": null,
+            "startsAt": "2027-02-26T10:15:00",
+            "endsAt": "2027-02-26T10:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1236940",
+            "title": "Software engineering is dead. Long live Software engineering! Surviving and thriving in the new era",
+            "description": "Software engineering has changed. Models and tooling have passed a threshold, it's simultaneously painful and exhilarating, our roles in the process are changing. There is a lot to deal with: the emotional responses of our own personal Kübler-Ross change processes, the huge amount of noise, options, marketing hype, the explosion of innovation and how on earth to keep up with the eye-watering pace of change! Incredible productivity gains are possible and increasingly expected in the boardroom, but resources are not infinite, we must consider the environmental impact. We're also expected to ensure quality while moving towards a world where we won't be able to review every line of code. We need to come to terms with the redefinition of the value that we add.\r\n\r\nIn this hopefully positive but thought provoking talk, Andrew will take a look at what's happened recently, explore some of the good and not so good elements, share some practical advice on what new things are important to understand and how to get started, including real life case studies of critical changes to complex legacy code 100% using AI via Brady Gaster's Squad. We'll also think through some of the risks we now face as an industry.",
+            "startsAt": "2027-02-26T10:30:00",
+            "endsAt": "2027-02-26T11:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "b46dfcf0-24ef-4e36-918c-ceb1a01c1a62",
+                "name": "Andrew Poole"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1337019",
+            "title": "What’s in my toolbox?",
+            "description": "Abstract\r\n“What’s in my toolbox?” is a high-level overview of the tools I actually use across the SDLC, with real examples of where they help (and where they don’t). It’s written with the idea that you don’t know what you don’t know, helping uncover gaps while giving attendees practical ways to expand and sharpen their own toolkit without overcomplicating how they work.\r\n\r\nDescription\r\nDuring my time working with various startups and founders, I always end up asking the same questions: “What's your plan for when X happens?” and “Have you thought about Y?”. At its core, this talk is grounded in the idea that you don’t know what you don’t know.\r\n\r\n“What’s in my toolbox?” is a candid tour through the tools I’ve actually used across the Software Development Lifecycle. From planning and documentation all the way through testing, CI/CD, observability, and the inevitable “why is this breaking in prod?” moments. This is not necessarily a set of tools you must use, these should be taken as a springboard to go and find what works for you.\r\n\r\nBy surfacing gaps and connecting tools across different stages of delivery, the session aims to help engineers expand their awareness without overwhelming them. Hopefully you walk away with a sharper, more intentional toolbox and maybe one or two fewer “I wish I’d known that earlier” moments.\r\n\r\nKey Takeaways\r\n1) You don’t know what you don’t know - and that’s okay\r\n2) Tools are context-dependent, there is no single best answer\r\n3) Build a connected toolbox, not a collection\r\n",
+            "startsAt": "2027-02-26T11:15:00",
+            "endsAt": "2027-02-26T12:00:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "3a8dc675-739b-4ccc-8b6c-92eb4f1b7f1b",
+                "name": "Isaac Oldwood"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "f09430ef-2512-48d5-8dc0-f5a497475619",
+            "title": "Lunch",
+            "description": null,
+            "startsAt": "2027-02-26T12:00:00",
+            "endsAt": "2027-02-26T13:00:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "03be9226-2845-4023-9ebb-97d000e44e41",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T13:00:00",
+            "endsAt": "2027-02-26T13:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1340667",
+            "title": "Can you see this slide? What happens when we forget about accessibility",
+            "description": "In my spare time, I build mobile apps. A while ago, I received an e-mail from a woman who uses a screen reader. She was using one of my apps and wanted to thank me for making it accessible.\r\n\r\nI was kind of surprised. Not because she used a screen reader, but because I hadn’t made accessibility that much of a priority in my app. Sure, I added a few things along the way, but mostly because I knew I probably should. Not because I was an accessibility expert.\r\n\r\nBut she could use my app. And that mattered to her.\r\n\r\nThat changed the way I look at accessibility. It made me realise that accessibility isn’t just about ticking some checkboxes on a WCAG list, knowing each guideline, or spending months redesigning an application. I learned that a few small decisions can make the difference between someone being able to use your app and being left out.\r\n\r\nAnd that matters a lot, because the things we build are used by real people. We can easily distinguish a red and green indicator from each other, or get the context of a page from just looking at it. But for some people these things become meaningless.\r\n\r\nAnd the problem is often not that developers don’t care about accessibility. It’s that we don’t always know what to look for. That’s what this talk will be about.\r\n\r\nI don’t want to give a boring presentation consistent of bullet-point checklists. I don’t want to give a long explanation of what WCAG consists. Instead, I want to make it fun, and show what accessibility problems actually look and feel like through examples.\r\n\r\nI’ll show how useless colour differentiation becomes to a colour blind person. I’ll show how meaningless an interface becomes to a screen reader when nothing is labelled correctly. And a lot more small examples on what to look out for. And the neat part is, I will show examples, which aren’t locked to a particular language or framework.\r\n\r\nAnd for the grand finale, I’ll show an app that gets almost everything wrong accessibility wise. And I will go through it feature by feature, finding the problems and fixing them. Not with complicated large rewrites, but just with some small, practical changes that make the app usable for more people.\r\n\r\nBecause I now believe that accessibility isn’t something that should be an afterthought. It should be something we keep in mind from the start of a project. And I want people to understand how important it is to try our best not to leave someone behind.\r\n\r\nThat’s what I want the audience to take away.",
+            "startsAt": "2027-02-26T13:45:00",
+            "endsAt": "2027-02-26T14:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "5e1285d1-b732-4d2b-88ee-48f71009ad90",
+                "name": "Dennis Moes"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "9c2f1f67-687e-4572-857e-c9d30d7c8db6",
+            "title": "Break",
+            "description": null,
+            "startsAt": "2027-02-26T14:30:00",
+            "endsAt": "2027-02-26T14:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1350903",
+            "title": "Why the Best Engineers Don't Always Get Promoted",
+            "description": "“Great work this year. You’ve really come along. Meets expectations. Let’s revisit promotion next year.” Sound familiar?\r\n\r\nBeing the best engineer usually gets you in the door, but it's rarely enough to get you promoted.\r\n\r\nYou can pump out tickets, solve difficult problems but still find yourself wondering why promotion never arrives. The people who progress fastest aren't always the strongest technically, but they know what success looks like in the role they are in.\r\n\r\nIn this talk, I’ll draw on my own experiences to share the habits that can make the biggest difference to your tech career, including finding out what success looks like, asking for uncomfortable feedback and protecting your time.\r\n\r\nSometimes it's not about playing the corporate game or pretending to be someone you're not. It's about making sure your effort is recognised. \r\n\r\nYou’ll leave with small, practical actions you can use at interviews, during probation and throughout every stage of your career.",
+            "startsAt": "2027-02-26T14:45:00",
+            "endsAt": "2027-02-26T15:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "23d81580-b4a9-47b8-a7db-5c59e2c05db9",
+                "name": "Ainsley Clark"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1293758",
+            "title": "Why Security Sucks, and How I Made Mine Suck Less",
+            "description": "I shipped a security control that everyone in my company quietly turned off, and I did not find out for weeks. That is where this talk starts, because it is the most honest thing I can tell a room about why security keeps losing. The tools mostly work. The problem is that we build the whole thing around telling developers no, and developers route around anything that tells them no. If you have ever ignored a security warning to get your work done, this talk is about why you were probably right to, and what security should have done instead.\r\nI rolled out a policy, set it to block bad deploys on a Monday, and felt good about myself. What I had actually done was hand every developer a problem: a blocked deploy with an error they could not read, standing between them and going home. So they did the sensible thing and went around it. Someone excluded their project. Someone switched the check off. By the time I looked properly, the policy was green on every dashboard and applied to almost nobody. I had not secured anything. I had taught a smart team that my controls were an obstacle to remove, which is worse than shipping nothing, because now they route around the next one on reflex.\r\nYou do not need to work in security to recognise this. You are the developer in the story. Every warning you have muted, every check you have skipped to ship on time, was a rational response to a control that cost you more than the risk felt worth. That is not a discipline problem, it is a design problem, and it is the person who built the control who got it wrong, not you.\r\nHere is why it should worry the security side even when the dashboards look clean. Green is the lie. A control that gets bypassed does not show up as broken, it shows up as fine, right until something goes wrong through the gap nobody was watching. I will show the exact ways mine got switched off, and how I only noticed because I started watching for the bypass instead of trusting the green.\r\nThen what I changed, because the point is not to feel clever about the failure. Roll a control out quietly first, so it shows me what it would break before it breaks anything. Make the safe way the easy way, or accept that the easy way wins. Watch the exits, because the quiet bypass is the one that hurts. The controls I rebuilt like this are still on, and that is the only measure I trust: not that a control is strict, but that it survived contact with the people it constrains.\r\nYou will leave with one question to ask about any rule your team has to follow, whether you write the rules or just live with them: is complying with this cheaper than going around it? Because until the answer is yes, people go around it, and that has always been the fault of whoever built it.",
+            "startsAt": "2027-02-26T15:30:00",
+            "endsAt": "2027-02-26T16:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "6339b5ab-87bf-4eee-a53d-ca76a72fa02b",
+                "name": "Osama Okunbo"
+              }
+            ],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "2527aae5-7b2f-4798-8880-e9b87dd0c45b",
+            "title": "Break",
+            "description": null,
+            "startsAt": "2027-02-26T16:15:00",
+            "endsAt": "2027-02-26T16:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "34aa12e3-f2f9-425d-8cdd-5c6d83f20fc8",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T16:30:00",
+            "endsAt": "2027-02-26T17:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "3ce34344-58c1-4301-8de5-3ab1a6889105",
+            "title": "Thanks and Celebrations!",
+            "description": null,
+            "startsAt": "2027-02-26T17:15:00",
+            "endsAt": "2027-02-26T17:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "ddac332a-52b2-48d7-9a15-36f0a8532cef",
+            "title": "Conference Dinner",
+            "description": null,
+            "startsAt": "2027-02-26T17:30:00",
+            "endsAt": "2027-02-26T17:45:00",
+            "isServiceSession": true,
+            "isPlenumSession": true,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83815,
+            "room": "Main Auditorium",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      },
+      {
+        "id": 83816,
+        "name": "Conference Room 1",
+        "sessions": [
+          {
+            "id": "1320799",
+            "title": "Learning to code when the AI can do it for you",
+            "description": "In early 2024 we hired two entry level developers. Both of them used AI to assist their development, and both used it constantly, but they used it in completely different ways. One treated it like a tutor. They'd get it to solve the problem, then make it explain why, and stay with it until they understood the thing themselves, so that next time they wouldn't need to ask. The other treated it like a vending machine, taking the answer and moving on.\r\n\r\nA year later they were different calibres of engineer, and the gap was not a small one. The tool hadn't done that to them, it was the accumulation of decisions they had made in how the tool was used.\r\n\r\nThis talk is about the habits that seemed to separate those two and about what we changed as an organisation in response to that gap. It's aimed at anyone using these tools early in their career to help them use them effectively, upskill themselves, and stay valuable as developers. It's also aimed at people who hire and mentor juniors, looking for ways to help them develop whilst still being AI-assisted.   ",
+            "startsAt": "2027-02-26T10:30:00",
+            "endsAt": "2027-02-26T11:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "4dfc7173-c567-47e9-810a-fb801a1d4ea5",
+                "name": "Jack Saunders"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1270334",
+            "title": "Bug Out: A Developer's Guide to the Apocalypse",
+            "description": "What happens when those robots Putin dropped in the sea cut the cables? What happens when the traffic lights go out but John McClane is not around?\r\n\r\nAs developers, we are uniquely qualified to prepare for such an eventuality. We think about system failures all the time but do we  apply the same logic to our own lives?\r\n\r\nThis talk dispatches with the traditional \"doom and gloom\" of prepping and offers practical advice. Things you'll learn in this talk:\r\n- How to back up your house electricity\r\n- How to communicate during a blackout (live demo)\r\n- What to store at home in case the worst happens\r\n- Other benefits of prepping",
+            "startsAt": "2027-02-26T11:15:00",
+            "endsAt": "2027-02-26T12:00:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "2c954708-06ec-4b6b-bba1-969250ab9050",
+                "name": "Matt Reid"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1256866",
+            "title": "The Lost Art of Learning",
+            "description": "We live in a world with instant access to almost all human knowledge. We have YouTube tutorials, online courses, AI assistants, podcasts, and more information than any generation in history.\r\n\r\nYet many of us feel like we're learning less deeply than ever before.\r\n\r\nAs someone who left traditional education at a young age(12), learning became something I had to figure out for myself. Over the years I've taught myself software development, piano, climbing, psychology, and many other random things, and along the way I became fascinated by the relationship between effort, attention, and mastery.\r\n\r\nIn this talk, we will explore the psychology behind learning, memory, attention, and mastery. We'll look at why modern technology often creates the illusion of progress, why struggle is an essential part of the learning process, and how concepts such as retrieval practice and desirable difficulty can dramatically improve long-term retention.\r\n\r\nMost importantly, we will discuss how to become a better learner in an age of infinite information and instant answers.\r\n\r\nAttendees will leave with practical techniques they can immediately apply to learning new technical skills, building expertise, and rediscovering the satisfaction that comes from genuine mastery.\r\n\r\nI am sure they will leave with a couple of book suggestions too.\r\n",
+            "startsAt": "2027-02-26T13:00:00",
+            "endsAt": "2027-02-26T13:45:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "89df4083-8547-445e-bc3f-52f42af89c6e",
+                "name": "Hayden Kerr"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "7e0445ec-1eee-4d86-8102-00ae68305129",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T13:45:00",
+            "endsAt": "2027-02-26T14:30:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1348171",
+            "title": "10 Years of Data Engineering with Python",
+            "description": "Looking back at the unlikely marriage of big data processing and the Python language and the golden age of open source projects being adopted into the \"modern data stack\" and eventually selling for $millions in the industry consolidation that followed.",
+            "startsAt": "2027-02-26T14:45:00",
+            "endsAt": "2027-02-26T15:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "0fbc9108-c2fa-431c-949e-ef23f61a156e",
+                "name": "Sam Greenwood"
+              }
+            ],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "84d7f14d-dc8c-402d-b40a-e5fe4644bd14",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T15:30:00",
+            "endsAt": "2027-02-26T16:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83816,
+            "room": "Conference Room 1",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      },
+      {
+        "id": 83817,
+        "name": "Conference Room 2",
+        "sessions": [
+          {
+            "id": "698ef54d-2de6-465b-ae0e-36f8c36b4ccc",
+            "title": "Awaiting confirmation",
+            "description": null,
+            "startsAt": "2027-02-26T10:30:00",
+            "endsAt": "2027-02-26T11:15:00",
+            "isServiceSession": true,
+            "isPlenumSession": false,
+            "speakers": [],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": null,
+            "isInformed": false,
+            "isConfirmed": false
+          },
+          {
+            "id": "1344227",
+            "title": "Delving too greedily and too deep into LOTR",
+            "description": "A computer vision talk based on the (currently incomplete) findings of https://github.com/gamgee-app/strider, an application written to compare the differences between different editions of the same movie. Notably tested with the Theatrical and Extended editions of the Lord of the Rings. What proceeds is an analysis of the techniques involved, showing the findings in relation to LOTR, and applications of the results (which includes a replica Sting sword that glows blue when an extended scene is playing).",
+            "startsAt": "2027-02-26T11:15:00",
+            "endsAt": "2027-02-26T12:00:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "c70bbd79-238d-425f-a2b0-0368b6987fae",
+                "name": "Oliver Broomhall"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1221273",
+            "title": "Mastering Composition vs Inheritance",
+            "description": "“Favour composition over inheritance” is an easy line to trot out to junior developers getting their first taste of object-oriented programming, but what does it actually look like in practice?\r\n\r\nIn this talk, we will look more deeply at inheritance, understand its strengths, and where it goes wrong. We will then look at composition and how to build complex behaviour by combining independent objects. Finally, we will explore some heuristics for choosing one over the other.",
+            "startsAt": "2027-02-26T13:00:00",
+            "endsAt": "2027-02-26T13:45:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "2915d097-9708-482e-a267-b873229bb830",
+                "name": "Ben Askew-Gale"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1345268",
+            "title": "You can do that in a browser?!",
+            "description": "Every once in a while, I end up on an MDN page that describes a web API that does something I didn't even know you were allowed to do in a browser! I want to share the 3 that I've found to be most interesting: decompress files, modify files on the user's own disk, and even run command-line tools in the browser.\r\n\r\nNot to worry, I do not plan to read MDN pages out loud. Instead, I will structure the talk as 3 concrete problems I've had in the past, and how I solved each one. I will also give a few examples where using those APIs ended up being a bad idea, and the limitations I ran up against, namely browser RAM limits and CORS nonsense.\r\n\r\nMy goal with the talk is to show people that the browser can do more than they think, and my hope is that they will leave the talk excited to try offloading more work to the browser in their own web apps.\r\n",
+            "startsAt": "2027-02-26T13:45:00",
+            "endsAt": "2027-02-26T14:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "c0c7c4e5-0c95-45ae-a120-31eb8e804d52",
+                "name": "Robert Aboukhalil"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1345040",
+            "title": "Rust on the Game Boy Advance",
+            "description": "Today we can use modern languages to write games for old consoles. Rust is well suited for writing code to interact with the low level hardware as well as writing the high level game code. You will be taken on a tour around the hardware of the Game Boy Advance and how you could approach designing an ergonomic API around it. ",
+            "startsAt": "2027-02-26T14:45:00",
+            "endsAt": "2027-02-26T15:30:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "f7f8cfd3-1b5a-434e-ab38-c2ca8963256b",
+                "name": "Corwin Kuiper"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          },
+          {
+            "id": "1306935",
+            "title": "Skill issue: Teaching robots to play Counter-Strike with imitation learning",
+            "description": "Do you wish you had an equal that can play Counter-Strike just as godlike as you? Thanks to recent development in Robot Foundation Models (RFMs), robots can learn how to play video games just like you, imitating your best and worst behavior.\r\n\r\nIn this talk, Thomas Endres and Jonas Mayer show you how you can use imitation learning to teach an RFM to play arbitrary games. They draw first blood with an introduction into Robot Foundation Models. You'll learn how they work, what kind of data they are designed to process and how that makes NVIDIA's GR00T perfect for playing video games. After that they quick scope the concept of imitation learning, what kind of data they need to train their GR00T and how they can collect it from games. Finally, they'll tell the story of leveling up their model from total noob to global elite - one failure at a time - and share all the things that they learned along the way.",
+            "startsAt": "2027-02-26T15:30:00",
+            "endsAt": "2027-02-26T16:15:00",
+            "isServiceSession": false,
+            "isPlenumSession": false,
+            "speakers": [
+              {
+                "id": "dd1835e4-cf2e-4122-b9d0-59f59914b5ee",
+                "name": "Thomas Endres"
+              },
+              {
+                "id": "c6d5c0cd-df49-4938-9dbe-cd74002f73f1",
+                "name": "Jonas Mayer"
+              }
+            ],
+            "categories": [],
+            "roomId": 83817,
+            "room": "Conference Room 2",
+            "liveUrl": null,
+            "recordingUrl": null,
+            "status": "Accepted",
+            "isInformed": true,
+            "isConfirmed": true
+          }
+        ],
+        "hasOnlyPlenumSessions": false
+      }
+    ],
+    "timeSlots": [
+      {
+        "slotStart": "08:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "141685ca-9f02-4ead-826e-76ddac83a1b7",
+              "title": "Registration",
+              "description": null,
+              "startsAt": "2027-02-26T08:30:00",
+              "endsAt": "2027-02-26T09:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "09:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "def254e7-7f46-4a25-84b8-0a9af9393271",
+              "title": "Welcome and Introductions",
+              "description": null,
+              "startsAt": "2027-02-26T09:15:00",
+              "endsAt": "2027-02-26T09:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "09:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "5f58f2f8-88b9-4ede-b68c-b274d46b3378",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T09:30:00",
+              "endsAt": "2027-02-26T10:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "10:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "a940a48f-d1f3-439e-8d81-f61bf96a96bd",
+              "title": "Break",
+              "description": null,
+              "startsAt": "2027-02-26T10:15:00",
+              "endsAt": "2027-02-26T10:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "10:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1236940",
+              "title": "Software engineering is dead. Long live Software engineering! Surviving and thriving in the new era",
+              "description": "Software engineering has changed. Models and tooling have passed a threshold, it's simultaneously painful and exhilarating, our roles in the process are changing. There is a lot to deal with: the emotional responses of our own personal Kübler-Ross change processes, the huge amount of noise, options, marketing hype, the explosion of innovation and how on earth to keep up with the eye-watering pace of change! Incredible productivity gains are possible and increasingly expected in the boardroom, but resources are not infinite, we must consider the environmental impact. We're also expected to ensure quality while moving towards a world where we won't be able to review every line of code. We need to come to terms with the redefinition of the value that we add.\r\n\r\nIn this hopefully positive but thought provoking talk, Andrew will take a look at what's happened recently, explore some of the good and not so good elements, share some practical advice on what new things are important to understand and how to get started, including real life case studies of critical changes to complex legacy code 100% using AI via Brady Gaster's Squad. We'll also think through some of the risks we now face as an industry.",
+              "startsAt": "2027-02-26T10:30:00",
+              "endsAt": "2027-02-26T11:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "b46dfcf0-24ef-4e36-918c-ceb1a01c1a62",
+                  "name": "Andrew Poole"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1320799",
+              "title": "Learning to code when the AI can do it for you",
+              "description": "In early 2024 we hired two entry level developers. Both of them used AI to assist their development, and both used it constantly, but they used it in completely different ways. One treated it like a tutor. They'd get it to solve the problem, then make it explain why, and stay with it until they understood the thing themselves, so that next time they wouldn't need to ask. The other treated it like a vending machine, taking the answer and moving on.\r\n\r\nA year later they were different calibres of engineer, and the gap was not a small one. The tool hadn't done that to them, it was the accumulation of decisions they had made in how the tool was used.\r\n\r\nThis talk is about the habits that seemed to separate those two and about what we changed as an organisation in response to that gap. It's aimed at anyone using these tools early in their career to help them use them effectively, upskill themselves, and stay valuable as developers. It's also aimed at people who hire and mentor juniors, looking for ways to help them develop whilst still being AI-assisted.   ",
+              "startsAt": "2027-02-26T10:30:00",
+              "endsAt": "2027-02-26T11:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "4dfc7173-c567-47e9-810a-fb801a1d4ea5",
+                  "name": "Jack Saunders"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "698ef54d-2de6-465b-ae0e-36f8c36b4ccc",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T10:30:00",
+              "endsAt": "2027-02-26T11:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "11:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1337019",
+              "title": "What’s in my toolbox?",
+              "description": "Abstract\r\n“What’s in my toolbox?” is a high-level overview of the tools I actually use across the SDLC, with real examples of where they help (and where they don’t). It’s written with the idea that you don’t know what you don’t know, helping uncover gaps while giving attendees practical ways to expand and sharpen their own toolkit without overcomplicating how they work.\r\n\r\nDescription\r\nDuring my time working with various startups and founders, I always end up asking the same questions: “What's your plan for when X happens?” and “Have you thought about Y?”. At its core, this talk is grounded in the idea that you don’t know what you don’t know.\r\n\r\n“What’s in my toolbox?” is a candid tour through the tools I’ve actually used across the Software Development Lifecycle. From planning and documentation all the way through testing, CI/CD, observability, and the inevitable “why is this breaking in prod?” moments. This is not necessarily a set of tools you must use, these should be taken as a springboard to go and find what works for you.\r\n\r\nBy surfacing gaps and connecting tools across different stages of delivery, the session aims to help engineers expand their awareness without overwhelming them. Hopefully you walk away with a sharper, more intentional toolbox and maybe one or two fewer “I wish I’d known that earlier” moments.\r\n\r\nKey Takeaways\r\n1) You don’t know what you don’t know - and that’s okay\r\n2) Tools are context-dependent, there is no single best answer\r\n3) Build a connected toolbox, not a collection\r\n",
+              "startsAt": "2027-02-26T11:15:00",
+              "endsAt": "2027-02-26T12:00:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "3a8dc675-739b-4ccc-8b6c-92eb4f1b7f1b",
+                  "name": "Isaac Oldwood"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1270334",
+              "title": "Bug Out: A Developer's Guide to the Apocalypse",
+              "description": "What happens when those robots Putin dropped in the sea cut the cables? What happens when the traffic lights go out but John McClane is not around?\r\n\r\nAs developers, we are uniquely qualified to prepare for such an eventuality. We think about system failures all the time but do we  apply the same logic to our own lives?\r\n\r\nThis talk dispatches with the traditional \"doom and gloom\" of prepping and offers practical advice. Things you'll learn in this talk:\r\n- How to back up your house electricity\r\n- How to communicate during a blackout (live demo)\r\n- What to store at home in case the worst happens\r\n- Other benefits of prepping",
+              "startsAt": "2027-02-26T11:15:00",
+              "endsAt": "2027-02-26T12:00:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "2c954708-06ec-4b6b-bba1-969250ab9050",
+                  "name": "Matt Reid"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1344227",
+              "title": "Delving too greedily and too deep into LOTR",
+              "description": "A computer vision talk based on the (currently incomplete) findings of https://github.com/gamgee-app/strider, an application written to compare the differences between different editions of the same movie. Notably tested with the Theatrical and Extended editions of the Lord of the Rings. What proceeds is an analysis of the techniques involved, showing the findings in relation to LOTR, and applications of the results (which includes a replica Sting sword that glows blue when an extended scene is playing).",
+              "startsAt": "2027-02-26T11:15:00",
+              "endsAt": "2027-02-26T12:00:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "c70bbd79-238d-425f-a2b0-0368b6987fae",
+                  "name": "Oliver Broomhall"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "12:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "f09430ef-2512-48d5-8dc0-f5a497475619",
+              "title": "Lunch",
+              "description": null,
+              "startsAt": "2027-02-26T12:00:00",
+              "endsAt": "2027-02-26T13:00:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "13:00:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "03be9226-2845-4023-9ebb-97d000e44e41",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T13:00:00",
+              "endsAt": "2027-02-26T13:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1256866",
+              "title": "The Lost Art of Learning",
+              "description": "We live in a world with instant access to almost all human knowledge. We have YouTube tutorials, online courses, AI assistants, podcasts, and more information than any generation in history.\r\n\r\nYet many of us feel like we're learning less deeply than ever before.\r\n\r\nAs someone who left traditional education at a young age(12), learning became something I had to figure out for myself. Over the years I've taught myself software development, piano, climbing, psychology, and many other random things, and along the way I became fascinated by the relationship between effort, attention, and mastery.\r\n\r\nIn this talk, we will explore the psychology behind learning, memory, attention, and mastery. We'll look at why modern technology often creates the illusion of progress, why struggle is an essential part of the learning process, and how concepts such as retrieval practice and desirable difficulty can dramatically improve long-term retention.\r\n\r\nMost importantly, we will discuss how to become a better learner in an age of infinite information and instant answers.\r\n\r\nAttendees will leave with practical techniques they can immediately apply to learning new technical skills, building expertise, and rediscovering the satisfaction that comes from genuine mastery.\r\n\r\nI am sure they will leave with a couple of book suggestions too.\r\n",
+              "startsAt": "2027-02-26T13:00:00",
+              "endsAt": "2027-02-26T13:45:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "89df4083-8547-445e-bc3f-52f42af89c6e",
+                  "name": "Hayden Kerr"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1221273",
+              "title": "Mastering Composition vs Inheritance",
+              "description": "“Favour composition over inheritance” is an easy line to trot out to junior developers getting their first taste of object-oriented programming, but what does it actually look like in practice?\r\n\r\nIn this talk, we will look more deeply at inheritance, understand its strengths, and where it goes wrong. We will then look at composition and how to build complex behaviour by combining independent objects. Finally, we will explore some heuristics for choosing one over the other.",
+              "startsAt": "2027-02-26T13:00:00",
+              "endsAt": "2027-02-26T13:45:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "2915d097-9708-482e-a267-b873229bb830",
+                  "name": "Ben Askew-Gale"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "13:45:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1340667",
+              "title": "Can you see this slide? What happens when we forget about accessibility",
+              "description": "In my spare time, I build mobile apps. A while ago, I received an e-mail from a woman who uses a screen reader. She was using one of my apps and wanted to thank me for making it accessible.\r\n\r\nI was kind of surprised. Not because she used a screen reader, but because I hadn’t made accessibility that much of a priority in my app. Sure, I added a few things along the way, but mostly because I knew I probably should. Not because I was an accessibility expert.\r\n\r\nBut she could use my app. And that mattered to her.\r\n\r\nThat changed the way I look at accessibility. It made me realise that accessibility isn’t just about ticking some checkboxes on a WCAG list, knowing each guideline, or spending months redesigning an application. I learned that a few small decisions can make the difference between someone being able to use your app and being left out.\r\n\r\nAnd that matters a lot, because the things we build are used by real people. We can easily distinguish a red and green indicator from each other, or get the context of a page from just looking at it. But for some people these things become meaningless.\r\n\r\nAnd the problem is often not that developers don’t care about accessibility. It’s that we don’t always know what to look for. That’s what this talk will be about.\r\n\r\nI don’t want to give a boring presentation consistent of bullet-point checklists. I don’t want to give a long explanation of what WCAG consists. Instead, I want to make it fun, and show what accessibility problems actually look and feel like through examples.\r\n\r\nI’ll show how useless colour differentiation becomes to a colour blind person. I’ll show how meaningless an interface becomes to a screen reader when nothing is labelled correctly. And a lot more small examples on what to look out for. And the neat part is, I will show examples, which aren’t locked to a particular language or framework.\r\n\r\nAnd for the grand finale, I’ll show an app that gets almost everything wrong accessibility wise. And I will go through it feature by feature, finding the problems and fixing them. Not with complicated large rewrites, but just with some small, practical changes that make the app usable for more people.\r\n\r\nBecause I now believe that accessibility isn’t something that should be an afterthought. It should be something we keep in mind from the start of a project. And I want people to understand how important it is to try our best not to leave someone behind.\r\n\r\nThat’s what I want the audience to take away.",
+              "startsAt": "2027-02-26T13:45:00",
+              "endsAt": "2027-02-26T14:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "5e1285d1-b732-4d2b-88ee-48f71009ad90",
+                  "name": "Dennis Moes"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "7e0445ec-1eee-4d86-8102-00ae68305129",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T13:45:00",
+              "endsAt": "2027-02-26T14:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1345268",
+              "title": "You can do that in a browser?!",
+              "description": "Every once in a while, I end up on an MDN page that describes a web API that does something I didn't even know you were allowed to do in a browser! I want to share the 3 that I've found to be most interesting: decompress files, modify files on the user's own disk, and even run command-line tools in the browser.\r\n\r\nNot to worry, I do not plan to read MDN pages out loud. Instead, I will structure the talk as 3 concrete problems I've had in the past, and how I solved each one. I will also give a few examples where using those APIs ended up being a bad idea, and the limitations I ran up against, namely browser RAM limits and CORS nonsense.\r\n\r\nMy goal with the talk is to show people that the browser can do more than they think, and my hope is that they will leave the talk excited to try offloading more work to the browser in their own web apps.\r\n",
+              "startsAt": "2027-02-26T13:45:00",
+              "endsAt": "2027-02-26T14:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "c0c7c4e5-0c95-45ae-a120-31eb8e804d52",
+                  "name": "Robert Aboukhalil"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "14:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "9c2f1f67-687e-4572-857e-c9d30d7c8db6",
+              "title": "Break",
+              "description": null,
+              "startsAt": "2027-02-26T14:30:00",
+              "endsAt": "2027-02-26T14:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "14:45:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1350903",
+              "title": "Why the Best Engineers Don't Always Get Promoted",
+              "description": "“Great work this year. You’ve really come along. Meets expectations. Let’s revisit promotion next year.” Sound familiar?\r\n\r\nBeing the best engineer usually gets you in the door, but it's rarely enough to get you promoted.\r\n\r\nYou can pump out tickets, solve difficult problems but still find yourself wondering why promotion never arrives. The people who progress fastest aren't always the strongest technically, but they know what success looks like in the role they are in.\r\n\r\nIn this talk, I’ll draw on my own experiences to share the habits that can make the biggest difference to your tech career, including finding out what success looks like, asking for uncomfortable feedback and protecting your time.\r\n\r\nSometimes it's not about playing the corporate game or pretending to be someone you're not. It's about making sure your effort is recognised. \r\n\r\nYou’ll leave with small, practical actions you can use at interviews, during probation and throughout every stage of your career.",
+              "startsAt": "2027-02-26T14:45:00",
+              "endsAt": "2027-02-26T15:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "23d81580-b4a9-47b8-a7db-5c59e2c05db9",
+                  "name": "Ainsley Clark"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "1348171",
+              "title": "10 Years of Data Engineering with Python",
+              "description": "Looking back at the unlikely marriage of big data processing and the Python language and the golden age of open source projects being adopted into the \"modern data stack\" and eventually selling for $millions in the industry consolidation that followed.",
+              "startsAt": "2027-02-26T14:45:00",
+              "endsAt": "2027-02-26T15:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "0fbc9108-c2fa-431c-949e-ef23f61a156e",
+                  "name": "Sam Greenwood"
+                }
+              ],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1345040",
+              "title": "Rust on the Game Boy Advance",
+              "description": "Today we can use modern languages to write games for old consoles. Rust is well suited for writing code to interact with the low level hardware as well as writing the high level game code. You will be taken on a tour around the hardware of the Game Boy Advance and how you could approach designing an ergonomic API around it. ",
+              "startsAt": "2027-02-26T14:45:00",
+              "endsAt": "2027-02-26T15:30:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "f7f8cfd3-1b5a-434e-ab38-c2ca8963256b",
+                  "name": "Corwin Kuiper"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "15:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "1293758",
+              "title": "Why Security Sucks, and How I Made Mine Suck Less",
+              "description": "I shipped a security control that everyone in my company quietly turned off, and I did not find out for weeks. That is where this talk starts, because it is the most honest thing I can tell a room about why security keeps losing. The tools mostly work. The problem is that we build the whole thing around telling developers no, and developers route around anything that tells them no. If you have ever ignored a security warning to get your work done, this talk is about why you were probably right to, and what security should have done instead.\r\nI rolled out a policy, set it to block bad deploys on a Monday, and felt good about myself. What I had actually done was hand every developer a problem: a blocked deploy with an error they could not read, standing between them and going home. So they did the sensible thing and went around it. Someone excluded their project. Someone switched the check off. By the time I looked properly, the policy was green on every dashboard and applied to almost nobody. I had not secured anything. I had taught a smart team that my controls were an obstacle to remove, which is worse than shipping nothing, because now they route around the next one on reflex.\r\nYou do not need to work in security to recognise this. You are the developer in the story. Every warning you have muted, every check you have skipped to ship on time, was a rational response to a control that cost you more than the risk felt worth. That is not a discipline problem, it is a design problem, and it is the person who built the control who got it wrong, not you.\r\nHere is why it should worry the security side even when the dashboards look clean. Green is the lie. A control that gets bypassed does not show up as broken, it shows up as fine, right until something goes wrong through the gap nobody was watching. I will show the exact ways mine got switched off, and how I only noticed because I started watching for the bypass instead of trusting the green.\r\nThen what I changed, because the point is not to feel clever about the failure. Roll a control out quietly first, so it shows me what it would break before it breaks anything. Make the safe way the easy way, or accept that the easy way wins. Watch the exits, because the quiet bypass is the one that hurts. The controls I rebuilt like this are still on, and that is the only measure I trust: not that a control is strict, but that it survived contact with the people it constrains.\r\nYou will leave with one question to ask about any rule your team has to follow, whether you write the rules or just live with them: is complying with this cheaper than going around it? Because until the answer is yes, people go around it, and that has always been the fault of whoever built it.",
+              "startsAt": "2027-02-26T15:30:00",
+              "endsAt": "2027-02-26T16:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "6339b5ab-87bf-4eee-a53d-ca76a72fa02b",
+                  "name": "Osama Okunbo"
+                }
+              ],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 0
+          },
+          {
+            "id": 83816,
+            "name": "Conference Room 1",
+            "session": {
+              "id": "84d7f14d-dc8c-402d-b40a-e5fe4644bd14",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T15:30:00",
+              "endsAt": "2027-02-26T16:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": false,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83816,
+              "room": "Conference Room 1",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 1
+          },
+          {
+            "id": 83817,
+            "name": "Conference Room 2",
+            "session": {
+              "id": "1306935",
+              "title": "Skill issue: Teaching robots to play Counter-Strike with imitation learning",
+              "description": "Do you wish you had an equal that can play Counter-Strike just as godlike as you? Thanks to recent development in Robot Foundation Models (RFMs), robots can learn how to play video games just like you, imitating your best and worst behavior.\r\n\r\nIn this talk, Thomas Endres and Jonas Mayer show you how you can use imitation learning to teach an RFM to play arbitrary games. They draw first blood with an introduction into Robot Foundation Models. You'll learn how they work, what kind of data they are designed to process and how that makes NVIDIA's GR00T perfect for playing video games. After that they quick scope the concept of imitation learning, what kind of data they need to train their GR00T and how they can collect it from games. Finally, they'll tell the story of leveling up their model from total noob to global elite - one failure at a time - and share all the things that they learned along the way.",
+              "startsAt": "2027-02-26T15:30:00",
+              "endsAt": "2027-02-26T16:15:00",
+              "isServiceSession": false,
+              "isPlenumSession": false,
+              "speakers": [
+                {
+                  "id": "dd1835e4-cf2e-4122-b9d0-59f59914b5ee",
+                  "name": "Thomas Endres"
+                },
+                {
+                  "id": "c6d5c0cd-df49-4938-9dbe-cd74002f73f1",
+                  "name": "Jonas Mayer"
+                }
+              ],
+              "categories": [],
+              "roomId": 83817,
+              "room": "Conference Room 2",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": "Accepted",
+              "isInformed": true,
+              "isConfirmed": true
+            },
+            "index": 2
+          }
+        ]
+      },
+      {
+        "slotStart": "16:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "2527aae5-7b2f-4798-8880-e9b87dd0c45b",
+              "title": "Break",
+              "description": null,
+              "startsAt": "2027-02-26T16:15:00",
+              "endsAt": "2027-02-26T16:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "16:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "34aa12e3-f2f9-425d-8cdd-5c6d83f20fc8",
+              "title": "Awaiting confirmation",
+              "description": null,
+              "startsAt": "2027-02-26T16:30:00",
+              "endsAt": "2027-02-26T17:15:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "17:15:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "3ce34344-58c1-4301-8de5-3ab1a6889105",
+              "title": "Thanks and Celebrations!",
+              "description": null,
+              "startsAt": "2027-02-26T17:15:00",
+              "endsAt": "2027-02-26T17:30:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      },
+      {
+        "slotStart": "17:30:00",
+        "rooms": [
+          {
+            "id": 83815,
+            "name": "Main Auditorium",
+            "session": {
+              "id": "ddac332a-52b2-48d7-9a15-36f0a8532cef",
+              "title": "Conference Dinner",
+              "description": null,
+              "startsAt": "2027-02-26T17:30:00",
+              "endsAt": "2027-02-26T17:45:00",
+              "isServiceSession": true,
+              "isPlenumSession": true,
+              "speakers": [],
+              "categories": [],
+              "roomId": 83815,
+              "room": "Main Auditorium",
+              "liveUrl": null,
+              "recordingUrl": null,
+              "status": null,
+              "isInformed": false,
+              "isConfirmed": false
+            },
+            "index": 0
+          }
+        ]
+      }
+    ]
+  }
+]

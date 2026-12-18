@@ -4,51 +4,46 @@ namespace App\Services;
 
 use App\Data\Sessions\Schedule;
 use App\Data\Sessions\Speakers;
-use Error;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 
 class Sessionize
 {
-    public static function getSessions(?int $ttl = 10_800): Schedule
+    /**
+     * Data is served from cache while fresh, served stale (and refreshed after the
+     * response is sent) until the stale limit, then fetched synchronously. A failed
+     * refresh throws inside the deferred callback, so the stale copy survives.
+     */
+    private const FRESH_SECONDS = 15 * 60;
+
+    private const STALE_SECONDS = 7 * 24 * 60 * 60;
+
+    public function schedule(): Schedule
     {
-        if (app()->isLocal()) {
-            $ttl = 0;
-        }
-
-        $data = Cache::remember('sessionize_sessions', $ttl, function () {
-            $sessionize_id = config('variables.sessionize_id');
-            $response = Http::get("https://sessionize.com/api/v2/$sessionize_id/view/GridSmart");
-
-            if (! $response->ok()) {
-                throw new Error('Error getting sessions from Sessionize');
-            }
-
-            return $response->json();
-        });
-
-        $speakers = self::getSpeakers();
-
-        return Schedule::fromSessionize($data, $speakers);
+        return Schedule::fromSessionize($this->fetch('GridSmart'), $this->speakers());
     }
 
-    public static function getSpeakers(?int $ttl = 10_800): Speakers
+    public function speakers(): Speakers
     {
+        return Speakers::fromSessionize($this->fetch('Speakers'));
+    }
+
+    private function fetch(string $view): array
+    {
+        $id = config('variables.sessionize_id');
+        $request = fn () => Http::timeout(10)
+            ->get("https://sessionize.com/api/v2/{$id}/view/{$view}")
+            ->throw()
+            ->json();
+
         if (app()->isLocal()) {
-            $ttl = 0;
+            return $request();
         }
 
-        $data = Cache::remember('sessionize_speakers', $ttl, function () {
-            $sessionize_id = config('variables.sessionize_id');
-            $response = Http::get("https://sessionize.com/api/v2/$sessionize_id/view/Speakers");
-
-            if (! $response->ok()) {
-                throw new Error('Error getting speakers from Sessionize');
-            }
-
-            return $response->json();
-        });
-
-        return Speakers::fromSessionize($data);
+        return Cache::flexible(
+            "sessionize:{$id}:{$view}",
+            [self::FRESH_SECONDS, self::STALE_SECONDS],
+            $request,
+        );
     }
 }
